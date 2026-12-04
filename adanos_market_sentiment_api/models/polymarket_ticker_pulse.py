@@ -4,7 +4,10 @@ from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
 from .enums.mood import MoodOrStr
-from .polymarket_pulse_evidence2 import PolymarketPulseEvidence2, PolymarketPulseEvidence2Dict
+from .polymarket_pulse_evidence_polymarket_ticker_pulse import (
+    PolymarketPulseEvidencePolymarketTickerPulse,
+    PolymarketPulseEvidencePolymarketTickerPulseDict,
+)
 
 
 class PolymarketTickerPulse(SdkBaseModel):
@@ -25,7 +28,7 @@ class PolymarketTickerPulse(SdkBaseModel):
     warnings: Optional[list[str]] = UNSET
     """Stable machine-readable data quality, freshness and tradability warnings"""
 
-    evidence: PolymarketPulseEvidence2
+    evidence: PolymarketPulseEvidencePolymarketTickerPulse
     """Compact non-duplicative quality summary for the pulse inputs"""
 
 
@@ -35,4 +38,4 @@ class PolymarketTickerPulseDict(TypedDict):
     thin_data: bool
     why: list[str]
     warnings: NotRequired[list[str]]
-    evidence: PolymarketPulseEvidence2Dict
+    evidence: PolymarketPulseEvidencePolymarketTickerPulseDict

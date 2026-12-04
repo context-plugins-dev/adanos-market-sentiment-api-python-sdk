@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing_extensions import TypedDict
 
 from ..core import SdkBaseModel
-from .enums.trend1 import Trend1OrStr
+from .enums.trend_variant_paybiv import TrendVariantPaybivOrStr
 
 
 class NewsTrendingCountry(SdkBaseModel):
@@ -12,7 +12,7 @@ class NewsTrendingCountry(SdkBaseModel):
     buzz_score: float
     """Aggregated Buzz Score (0-100)"""
 
-    trend: Trend1OrStr
+    trend: TrendVariantPaybivOrStr
     """Activity momentum over the current 3 UTC days vs previous 3 UTC days using mentions/articles and source breadth;
     not price movement. For ``from``/``to``, anchors at ``to`` (or now when ``to`` is today)."""
 
@@ -48,7 +48,7 @@ class NewsTrendingCountry(SdkBaseModel):
 
 class NewsTrendingCountryDict(TypedDict):
     buzz_score: float
-    trend: Trend1OrStr
+    trend: TrendVariantPaybivOrStr
     mentions: int
     unique_tickers: int
     source_count: int

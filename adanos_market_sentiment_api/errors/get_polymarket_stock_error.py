@@ -7,14 +7,16 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getpolymarketstock1 import Response422Getpolymarketstock1
+from ..models.unions.response422_getpolymarketstock_get_polymarket_stock import (
+    Response422GetpolymarketstockGetPolymarketStock,
+)
 from ..models.unsupported_asset_error import UnsupportedAssetError
 
 GetPolymarketStockErrorBody: TypeAlias = (
     ErrorResponse
     | HistoricalLimitError
     | UnsupportedAssetError
-    | Response422Getpolymarketstock1
+    | Response422GetpolymarketstockGetPolymarketStock
     | RateLimitError
     | RawError
 )
@@ -31,7 +33,7 @@ class _GetPolymarketStockError:
             case 404:
                 return decode_json[UnsupportedAssetError](content)
             case 422:
-                return decode_json[Response422Getpolymarketstock1](content)
+                return decode_json[Response422GetpolymarketstockGetPolymarketStock](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

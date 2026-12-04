@@ -8,13 +8,15 @@ from ..models.compare_limit_error import CompareLimitError
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_compareredditcryptotokens1 import Response422Compareredditcryptotokens1
+from ..models.unions.response422_compareredditcryptotokens_compare_reddit_crypto_tokens import (
+    Response422CompareredditcryptotokensCompareRedditCryptoTokens,
+)
 
 CompareRedditCryptoTokensErrorBody: TypeAlias = (
     CompareLimitError
     | ErrorResponse
     | HistoricalLimitError
-    | Response422Compareredditcryptotokens1
+    | Response422CompareredditcryptotokensCompareRedditCryptoTokens
     | RateLimitError
     | RawError
 )
@@ -31,7 +33,7 @@ class _CompareRedditCryptoTokensError:
             case 403:
                 return decode_json[HistoricalLimitError](content)
             case 422:
-                return decode_json[Response422Compareredditcryptotokens1](content)
+                return decode_json[Response422CompareredditcryptotokensCompareRedditCryptoTokens](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

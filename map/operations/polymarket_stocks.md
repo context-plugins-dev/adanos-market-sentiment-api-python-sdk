@@ -17,7 +17,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `PolymarketCompareResponse`
 - **Returns (raw)**: `ApiResult[PolymarketCompareResponse, ComparePolymarketStocksErrorBody]`
 - **Error**: `ComparePolymarketStocksErrorBody` — **Case A (typed)**
-- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Comparepolymarketstocks1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422ComparepolymarketstocksComparePolymarketStocks` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -26,7 +26,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `CompareLimitError` | `adanos_market_sentiment_api/models/compare_limit_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Comparepolymarketstocks1` | `adanos_market_sentiment_api/models/unions/response422_comparepolymarketstocks1.py` |
+| `Response422ComparepolymarketstocksComparePolymarketStocks` | `adanos_market_sentiment_api/models/unions/response422_comparepolymarketstocks_compare_polymarket_stocks.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.polymarket_stocks.get_polymarket_market_sentiment
@@ -39,7 +39,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `PolymarketMarketSentimentResponse`
 - **Returns (raw)**: `ApiResult[PolymarketMarketSentimentResponse, GetPolymarketMarketSentimentErrorBody]`
 - **Error**: `GetPolymarketMarketSentimentErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getpolymarketmarketsentiment1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetpolymarketmarketsentimentGetPolymarketMarketSentiment` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -47,7 +47,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetPolymarketMarketSentimentErrorBody` | `adanos_market_sentiment_api/errors/get_polymarket_market_sentiment_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getpolymarketmarketsentiment1` | `adanos_market_sentiment_api/models/unions/response422_getpolymarketmarketsentiment1.py` |
+| `Response422GetpolymarketmarketsentimentGetPolymarketMarketSentiment` | `adanos_market_sentiment_api/models/unions/response422_getpolymarketmarketsentiment_get_polymarket_market_sentiment.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.polymarket_stocks.get_polymarket_stats
@@ -79,7 +79,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `PolymarketStockDetailResponse`
 - **Returns (raw)**: `ApiResult[PolymarketStockDetailResponse, GetPolymarketStockErrorBody]`
 - **Error**: `GetPolymarketStockErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422Getpolymarketstock1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422GetpolymarketstockGetPolymarketStock` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -88,7 +88,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
 | `UnsupportedAssetError` | `adanos_market_sentiment_api/models/unsupported_asset_error.py` |
-| `Response422Getpolymarketstock1` | `adanos_market_sentiment_api/models/unions/response422_getpolymarketstock1.py` |
+| `Response422GetpolymarketstockGetPolymarketStock` | `adanos_market_sentiment_api/models/unions/response422_getpolymarketstock_get_polymarket_stock.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.polymarket_stocks.get_polymarket_stock_raw_mentions
@@ -102,7 +102,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `PolymarketRawMentionsResponse`
 - **Returns (raw)**: `ApiResult[PolymarketRawMentionsResponse, GetPolymarketStockRawMentionsErrorBody]`
 - **Error**: `GetPolymarketStockRawMentionsErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422Getpolymarketstockrawmentions1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422GetpolymarketstockrawmentionsGetPolymarketStockRawMentions` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -111,7 +111,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
 | `UnsupportedAssetError` | `adanos_market_sentiment_api/models/unsupported_asset_error.py` |
-| `Response422Getpolymarketstockrawmentions1` | `adanos_market_sentiment_api/models/unions/response422_getpolymarketstockrawmentions1.py` |
+| `Response422GetpolymarketstockrawmentionsGetPolymarketStockRawMentions` | `adanos_market_sentiment_api/models/unions/response422_getpolymarketstockrawmentions_get_polymarket_stock_raw_mentions.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.polymarket_stocks.get_polymarket_trending_countries
@@ -124,7 +124,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[PolymarketTrendingCountry]`
 - **Returns (raw)**: `ApiResult[list[PolymarketTrendingCountry], GetPolymarketTrendingCountriesErrorBody]`
 - **Error**: `GetPolymarketTrendingCountriesErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getpolymarkettrendingcountries1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetpolymarkettrendingcountriesGetPolymarketTrendingCountries` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -132,7 +132,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetPolymarketTrendingCountriesErrorBody` | `adanos_market_sentiment_api/errors/get_polymarket_trending_countries_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getpolymarkettrendingcountries1` | `adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingcountries1.py` |
+| `Response422GetpolymarkettrendingcountriesGetPolymarketTrendingCountries` | `adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingcountries_get_polymarket_trending_countries.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.polymarket_stocks.get_polymarket_trending_sectors
@@ -145,7 +145,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[PolymarketTrendingSector]`
 - **Returns (raw)**: `ApiResult[list[PolymarketTrendingSector], GetPolymarketTrendingSectorsErrorBody]`
 - **Error**: `GetPolymarketTrendingSectorsErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getpolymarkettrendingsectors1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetpolymarkettrendingsectorsGetPolymarketTrendingSectors` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -153,7 +153,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetPolymarketTrendingSectorsErrorBody` | `adanos_market_sentiment_api/errors/get_polymarket_trending_sectors_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getpolymarkettrendingsectors1` | `adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingsectors1.py` |
+| `Response422GetpolymarkettrendingsectorsGetPolymarketTrendingSectors` | `adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingsectors_get_polymarket_trending_sectors.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.polymarket_stocks.get_polymarket_trending_stocks
@@ -166,7 +166,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[PolymarketTrendingStock]`
 - **Returns (raw)**: `ApiResult[list[PolymarketTrendingStock], GetPolymarketTrendingStocksErrorBody]`
 - **Error**: `GetPolymarketTrendingStocksErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getpolymarkettrendingstocks1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetpolymarkettrendingstocksGetPolymarketTrendingStocks` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -175,7 +175,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetPolymarketTrendingStocksErrorBody` | `adanos_market_sentiment_api/errors/get_polymarket_trending_stocks_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getpolymarkettrendingstocks1` | `adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingstocks1.py` |
+| `Response422GetpolymarkettrendingstocksGetPolymarketTrendingStocks` | `adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingstocks_get_polymarket_trending_stocks.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.polymarket_stocks.search_polymarket_stocks
@@ -189,13 +189,13 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `PolymarketSearchResponse`
 - **Returns (raw)**: `ApiResult[PolymarketSearchResponse, SearchPolymarketStocksErrorBody]`
 - **Error**: `SearchPolymarketStocksErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422Searchpolymarketstocks1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422SearchpolymarketstocksSearchPolymarketStocks` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
 | `PolymarketSearchResponse` | `adanos_market_sentiment_api/models/polymarket_search_response.py` |
 | `SearchPolymarketStocksErrorBody` | `adanos_market_sentiment_api/errors/search_polymarket_stocks_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
-| `Response422Searchpolymarketstocks1` | `adanos_market_sentiment_api/models/unions/response422_searchpolymarketstocks1.py` |
+| `Response422SearchpolymarketstocksSearchPolymarketStocks` | `adanos_market_sentiment_api/models/unions/response422_searchpolymarketstocks_search_polymarket_stocks.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 

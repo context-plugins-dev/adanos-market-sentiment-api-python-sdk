@@ -734,7 +734,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 400 | <code>[CompareLimitError](adanos_market_sentiment_api/models/compare_limit_error.py)</code> |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Comparenewsstocks1](adanos_market_sentiment_api/models/unions/response422_comparenewsstocks1.py)</code> |
+| 422 | <code>[Response422ComparenewsstocksCompareNewsStocks](adanos_market_sentiment_api/models/unions/response422_comparenewsstocks_compare_news_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -830,7 +830,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 400 | <code>[CompareLimitError](adanos_market_sentiment_api/models/compare_limit_error.py)</code> |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Comparenewsstocks1](adanos_market_sentiment_api/models/unions/response422_comparenewsstocks1.py)</code> |
+| 422 | <code>[Response422ComparenewsstocksCompareNewsStocks](adanos_market_sentiment_api/models/unions/response422_comparenewsstocks_compare_news_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -924,7 +924,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getnewsmarketsentiment1](adanos_market_sentiment_api/models/unions/response422_getnewsmarketsentiment1.py)</code> |
+| 422 | <code>[Response422GetnewsmarketsentimentGetNewsMarketSentiment](adanos_market_sentiment_api/models/unions/response422_getnewsmarketsentiment_get_news_market_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -1023,7 +1023,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getnewsmarketsentiment1](adanos_market_sentiment_api/models/unions/response422_getnewsmarketsentiment1.py)</code> |
+| 422 | <code>[Response422GetnewsmarketsentimentGetNewsMarketSentiment](adanos_market_sentiment_api/models/unions/response422_getnewsmarketsentiment_get_news_market_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -1201,7 +1201,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 404, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getnewsstockexplanation1](adanos_market_sentiment_api/models/unions/response422_getnewsstockexplanation1.py)</code> |
+| 422 | <code>[Response422GetnewsstockexplanationGetNewsStockExplanation](adanos_market_sentiment_api/models/unions/response422_getnewsstockexplanation_get_news_stock_explanation.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | 503 | <code>Any</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
@@ -1292,7 +1292,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 404, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getnewsstockexplanation1](adanos_market_sentiment_api/models/unions/response422_getnewsstockexplanation1.py)</code> |
+| 422 | <code>[Response422GetnewsstockexplanationGetNewsStockExplanation](adanos_market_sentiment_api/models/unions/response422_getnewsstockexplanation_get_news_stock_explanation.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | 503 | <code>Any</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
@@ -1394,7 +1394,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>[UnsupportedAssetError](adanos_market_sentiment_api/models/unsupported_asset_error.py)</code> |
-| 422 | <code>[Response422Getnewsstockmentions1](adanos_market_sentiment_api/models/unions/response422_getnewsstockmentions1.py)</code> |
+| 422 | <code>[Response422GetnewsstockmentionsGetNewsStockMentions](adanos_market_sentiment_api/models/unions/response422_getnewsstockmentions_get_news_stock_mentions.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -1500,7 +1500,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getnewsstockmentions1](adanos_market_sentiment_api/models/unions/response422_getnewsstockmentions1.py)</code> |
+| 422 | <code>[Response422GetnewsstockmentionsGetNewsStockMentions](adanos_market_sentiment_api/models/unions/response422_getnewsstockmentions_get_news_stock_mentions.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -1600,7 +1600,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>[UnsupportedAssetError](adanos_market_sentiment_api/models/unsupported_asset_error.py)</code> |
-| 422 | <code>[Response422Getnewsstocksentiment1](adanos_market_sentiment_api/models/unions/response422_getnewsstocksentiment1.py)</code> |
+| 422 | <code>[Response422GetnewsstocksentimentGetNewsStockSentiment](adanos_market_sentiment_api/models/unions/response422_getnewsstocksentiment_get_news_stock_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -1707,7 +1707,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>[UnsupportedAssetError](adanos_market_sentiment_api/models/unsupported_asset_error.py)</code> |
-| 422 | <code>[Response422Getnewsstocksentiment1](adanos_market_sentiment_api/models/unions/response422_getnewsstocksentiment1.py)</code> |
+| 422 | <code>[Response422GetnewsstocksentimentGetNewsStockSentiment](adanos_market_sentiment_api/models/unions/response422_getnewsstocksentiment_get_news_stock_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -1805,7 +1805,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Getnewstrendingcountries1](adanos_market_sentiment_api/models/unions/response422_getnewstrendingcountries1.py)</code> |
+| 422 | <code>[Response422GetnewstrendingcountriesGetNewsTrendingCountries](adanos_market_sentiment_api/models/unions/response422_getnewstrendingcountries_get_news_trending_countries.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -1906,7 +1906,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Getnewstrendingcountries1](adanos_market_sentiment_api/models/unions/response422_getnewstrendingcountries1.py)</code> |
+| 422 | <code>[Response422GetnewstrendingcountriesGetNewsTrendingCountries](adanos_market_sentiment_api/models/unions/response422_getnewstrendingcountries_get_news_trending_countries.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2004,7 +2004,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Getnewstrendingsectors1](adanos_market_sentiment_api/models/unions/response422_getnewstrendingsectors1.py)</code> |
+| 422 | <code>[Response422GetnewstrendingsectorsGetNewsTrendingSectors](adanos_market_sentiment_api/models/unions/response422_getnewstrendingsectors_get_news_trending_sectors.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2105,7 +2105,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Getnewstrendingsectors1](adanos_market_sentiment_api/models/unions/response422_getnewstrendingsectors1.py)</code> |
+| 422 | <code>[Response422GetnewstrendingsectorsGetNewsTrendingSectors](adanos_market_sentiment_api/models/unions/response422_getnewstrendingsectors_get_news_trending_sectors.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2204,7 +2204,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Getnewstrendingstocks1](adanos_market_sentiment_api/models/unions/response422_getnewstrendingstocks1.py)</code> |
+| 422 | <code>[Response422GetnewstrendingstocksGetNewsTrendingStocks](adanos_market_sentiment_api/models/unions/response422_getnewstrendingstocks_get_news_trending_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2217,7 +2217,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def get_news_trending_stocks_adanos_market_sentiment_api_documentation_news_stocks_api(*, from_: Date | None = None, to: Date | None = None, days: int | None = None, limit: int | None = 20, offset: int | None = 0, type_: Type1OrStr | None = None, source: str | None = None, request_options: RequestOptionsOrDict | None = None) -> list[NewsTrendingStock]</code></summary>
+<summary><code>def get_news_trending_stocks_adanos_market_sentiment_api_documentation_news_stocks_api(*, from_: Date | None = None, to: Date | None = None, days: int | None = None, limit: int | None = 20, offset: int | None = 0, type_: TypeGetNewsTrendingStocksOrStr | None = None, source: str | None = None, request_options: RequestOptionsOrDict | None = None) -> list[NewsTrendingStock]</code></summary>
 
 <dl>
 <dd>
@@ -2283,7 +2283,7 @@ except ApiError as e:
 | <code>days</code> | <code>int \| None</code> | Deprecated v1 compatibility shorthand. Prefer `from` and `to` for reproducible UTC date windows.<br>**Default**: <code>None</code> |
 | <code>limit</code> | <code>int \| None</code> | Maximum number of results<br>**Default**: <code>20</code> |
 | <code>offset</code> | <code>int \| None</code> | Number of items to skip for pagination<br>**Default**: <code>0</code> |
-| <code>type_</code> | <code>[Type1OrStr](adanos_market_sentiment_api/models/enums/type1.py) \| None</code> | Filter by asset type. Omit or use 'all' for all assets.<br>**Default**: <code>None</code> |
+| <code>type_</code> | <code>[TypeGetNewsTrendingStocksOrStr](adanos_market_sentiment_api/models/enums/type_get_news_trending_stocks.py) \| None</code> | Filter by asset type. Omit or use 'all' for all assets.<br>**Default**: <code>None</code> |
 | <code>source</code> | <code>str \| None</code> | Optional source filter (strict canonical source id or known alias)<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](adanos_market_sentiment_api/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
@@ -2306,7 +2306,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Getnewstrendingstocks1](adanos_market_sentiment_api/models/unions/response422_getnewstrendingstocks1.py)</code> |
+| 422 | <code>[Response422GetnewstrendingstocksGetNewsTrendingStocks](adanos_market_sentiment_api/models/unions/response422_getnewstrendingstocks_get_news_trending_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2390,7 +2390,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | Status | `error` is |
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
-| 422 | <code>[Response422Searchnewsstocks1](adanos_market_sentiment_api/models/unions/response422_searchnewsstocks1.py)</code> |
+| 422 | <code>[Response422SearchnewsstocksSearchNewsStocks](adanos_market_sentiment_api/models/unions/response422_searchnewsstocks_search_news_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2474,7 +2474,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | Status | `error` is |
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
-| 422 | <code>[Response422Searchnewsstocks1](adanos_market_sentiment_api/models/unions/response422_searchnewsstocks1.py)</code> |
+| 422 | <code>[Response422SearchnewsstocksSearchNewsStocks](adanos_market_sentiment_api/models/unions/response422_searchnewsstocks_search_news_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2570,7 +2570,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 400 | <code>[CompareLimitError](adanos_market_sentiment_api/models/compare_limit_error.py)</code> |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Comparepolymarketstocks1](adanos_market_sentiment_api/models/unions/response422_comparepolymarketstocks1.py)</code> |
+| 422 | <code>[Response422ComparepolymarketstocksComparePolymarketStocks](adanos_market_sentiment_api/models/unions/response422_comparepolymarketstocks_compare_polymarket_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2664,7 +2664,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getpolymarketmarketsentiment1](adanos_market_sentiment_api/models/unions/response422_getpolymarketmarketsentiment1.py)</code> |
+| 422 | <code>[Response422GetpolymarketmarketsentimentGetPolymarketMarketSentiment](adanos_market_sentiment_api/models/unions/response422_getpolymarketmarketsentiment_get_polymarket_market_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2864,7 +2864,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>[UnsupportedAssetError](adanos_market_sentiment_api/models/unsupported_asset_error.py)</code> |
-| 422 | <code>[Response422Getpolymarketstock1](adanos_market_sentiment_api/models/unions/response422_getpolymarketstock1.py)</code> |
+| 422 | <code>[Response422GetpolymarketstockGetPolymarketStock](adanos_market_sentiment_api/models/unions/response422_getpolymarketstock_get_polymarket_stock.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -2968,7 +2968,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>[UnsupportedAssetError](adanos_market_sentiment_api/models/unsupported_asset_error.py)</code> |
-| 422 | <code>[Response422Getpolymarketstockrawmentions1](adanos_market_sentiment_api/models/unions/response422_getpolymarketstockrawmentions1.py)</code> |
+| 422 | <code>[Response422GetpolymarketstockrawmentionsGetPolymarketStockRawMentions](adanos_market_sentiment_api/models/unions/response422_getpolymarketstockrawmentions_get_polymarket_stock_raw_mentions.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -3062,7 +3062,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getpolymarkettrendingcountries1](adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingcountries1.py)</code> |
+| 422 | <code>[Response422GetpolymarkettrendingcountriesGetPolymarketTrendingCountries](adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingcountries_get_polymarket_trending_countries.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -3156,7 +3156,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getpolymarkettrendingsectors1](adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingsectors1.py)</code> |
+| 422 | <code>[Response422GetpolymarkettrendingsectorsGetPolymarketTrendingSectors](adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingsectors_get_polymarket_trending_sectors.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -3251,7 +3251,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getpolymarkettrendingstocks1](adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingstocks1.py)</code> |
+| 422 | <code>[Response422GetpolymarkettrendingstocksGetPolymarketTrendingStocks](adanos_market_sentiment_api/models/unions/response422_getpolymarkettrendingstocks_get_polymarket_trending_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -3335,7 +3335,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | Status | `error` is |
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
-| 422 | <code>[Response422Searchpolymarketstocks1](adanos_market_sentiment_api/models/unions/response422_searchpolymarketstocks1.py)</code> |
+| 422 | <code>[Response422SearchpolymarketstocksSearchPolymarketStocks](adanos_market_sentiment_api/models/unions/response422_searchpolymarketstocks_search_polymarket_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -3431,7 +3431,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 400 | <code>[CompareLimitError](adanos_market_sentiment_api/models/compare_limit_error.py)</code> |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Compareredditcryptotokens1](adanos_market_sentiment_api/models/unions/response422_compareredditcryptotokens1.py)</code> |
+| 422 | <code>[Response422CompareredditcryptotokensCompareRedditCryptoTokens](adanos_market_sentiment_api/models/unions/response422_compareredditcryptotokens_compare_reddit_crypto_tokens.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -3531,7 +3531,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 400 | <code>[CompareLimitError](adanos_market_sentiment_api/models/compare_limit_error.py)</code> |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Compareredditcryptotokens1](adanos_market_sentiment_api/models/unions/response422_compareredditcryptotokens1.py)</code> |
+| 422 | <code>[Response422CompareredditcryptotokensCompareRedditCryptoTokens](adanos_market_sentiment_api/models/unions/response422_compareredditcryptotokens_compare_reddit_crypto_tokens.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -3628,7 +3628,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getredditcryptomarketsentiment1](adanos_market_sentiment_api/models/unions/response422_getredditcryptomarketsentiment1.py)</code> |
+| 422 | <code>[Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment](adanos_market_sentiment_api/models/unions/response422_getredditcryptomarketsentiment_get_reddit_crypto_market_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -3732,7 +3732,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getredditcryptomarketsentiment1](adanos_market_sentiment_api/models/unions/response422_getredditcryptomarketsentiment1.py)</code> |
+| 422 | <code>[Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment](adanos_market_sentiment_api/models/unions/response422_getredditcryptomarketsentiment_get_reddit_crypto_market_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -3918,7 +3918,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>[UnsupportedAssetError](adanos_market_sentiment_api/models/unsupported_asset_error.py)</code> |
-| 422 | <code>[Response422Getredditcryptotoken1](adanos_market_sentiment_api/models/unions/response422_getredditcryptotoken1.py)</code> |
+| 422 | <code>[Response422GetredditcryptotokenGetRedditCryptoToken](adanos_market_sentiment_api/models/unions/response422_getredditcryptotoken_get_reddit_crypto_token.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4019,7 +4019,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getredditcryptotokenmentions1](adanos_market_sentiment_api/models/unions/response422_getredditcryptotokenmentions1.py)</code> |
+| 422 | <code>[Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions](adanos_market_sentiment_api/models/unions/response422_getredditcryptotokenmentions_get_reddit_crypto_token_mentions.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4129,7 +4129,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getredditcryptotokenmentions1](adanos_market_sentiment_api/models/unions/response422_getredditcryptotokenmentions1.py)</code> |
+| 422 | <code>[Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions](adanos_market_sentiment_api/models/unions/response422_getredditcryptotokenmentions_get_reddit_crypto_token_mentions.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4235,7 +4235,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>[UnsupportedAssetError](adanos_market_sentiment_api/models/unsupported_asset_error.py)</code> |
-| 422 | <code>[Response422Getredditcryptotoken1](adanos_market_sentiment_api/models/unions/response422_getredditcryptotoken1.py)</code> |
+| 422 | <code>[Response422GetredditcryptotokenGetRedditCryptoToken](adanos_market_sentiment_api/models/unions/response422_getredditcryptotoken_get_reddit_crypto_token.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4330,7 +4330,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Getredditcryptotrending1](adanos_market_sentiment_api/models/unions/response422_getredditcryptotrending1.py)</code> |
+| 422 | <code>[Response422GetredditcryptotrendingGetRedditCryptoTrending](adanos_market_sentiment_api/models/unions/response422_getredditcryptotrending_get_reddit_crypto_trending.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4430,7 +4430,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Getredditcryptotrending1](adanos_market_sentiment_api/models/unions/response422_getredditcryptotrending1.py)</code> |
+| 422 | <code>[Response422GetredditcryptotrendingGetRedditCryptoTrending](adanos_market_sentiment_api/models/unions/response422_getredditcryptotrending_get_reddit_crypto_trending.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4515,7 +4515,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | Status | `error` is |
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
-| 422 | <code>[Response422Searchredditcrypto1](adanos_market_sentiment_api/models/unions/response422_searchredditcrypto1.py)</code> |
+| 422 | <code>[Response422SearchredditcryptoSearchRedditCrypto](adanos_market_sentiment_api/models/unions/response422_searchredditcrypto_search_reddit_crypto.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4600,7 +4600,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | Status | `error` is |
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
-| 422 | <code>[Response422Searchredditcrypto1](adanos_market_sentiment_api/models/unions/response422_searchredditcrypto1.py)</code> |
+| 422 | <code>[Response422SearchredditcryptoSearchRedditCrypto](adanos_market_sentiment_api/models/unions/response422_searchredditcrypto_search_reddit_crypto.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4701,7 +4701,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 400 | <code>[CompareLimitError](adanos_market_sentiment_api/models/compare_limit_error.py)</code> |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Comparestocks1](adanos_market_sentiment_api/models/unions/response422_comparestocks1.py)</code> |
+| 422 | <code>[Response422ComparestocksCompareStocks](adanos_market_sentiment_api/models/unions/response422_comparestocks_compare_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4798,7 +4798,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getredditmarketsentiment1](adanos_market_sentiment_api/models/unions/response422_getredditmarketsentiment1.py)</code> |
+| 422 | <code>[Response422GetredditmarketsentimentGetRedditMarketSentiment](adanos_market_sentiment_api/models/unions/response422_getredditmarketsentiment_get_reddit_market_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -4976,7 +4976,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 404, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getstockexplanation1](adanos_market_sentiment_api/models/unions/response422_getstockexplanation1.py)</code> |
+| 422 | <code>[Response422GetstockexplanationGetStockExplanation](adanos_market_sentiment_api/models/unions/response422_getstockexplanation_get_stock_explanation.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | 503 | <code>Any</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
@@ -5078,7 +5078,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getstockrawmentions1](adanos_market_sentiment_api/models/unions/response422_getstockrawmentions1.py)</code> |
+| 422 | <code>[Response422GetstockrawmentionsGetStockRawMentions](adanos_market_sentiment_api/models/unions/response422_getstockrawmentions_get_stock_raw_mentions.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -5180,7 +5180,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>[UnsupportedAssetError](adanos_market_sentiment_api/models/unsupported_asset_error.py)</code> |
-| 422 | <code>[Response422Getstocksentiment1](adanos_market_sentiment_api/models/unions/response422_getstocksentiment1.py)</code> |
+| 422 | <code>[Response422GetstocksentimentGetStockSentiment](adanos_market_sentiment_api/models/unions/response422_getstocksentiment_get_stock_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -5276,7 +5276,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Gettrendingcountries1](adanos_market_sentiment_api/models/unions/response422_gettrendingcountries1.py)</code> |
+| 422 | <code>[Response422GettrendingcountriesGetTrendingCountries](adanos_market_sentiment_api/models/unions/response422_gettrendingcountries_get_trending_countries.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -5372,7 +5372,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Gettrendingsectors1](adanos_market_sentiment_api/models/unions/response422_gettrendingsectors1.py)</code> |
+| 422 | <code>[Response422GettrendingsectorsGetTrendingSectors](adanos_market_sentiment_api/models/unions/response422_gettrendingsectors_get_trending_sectors.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -5468,7 +5468,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>Any</code> |
-| 422 | <code>[Response422Gettrendingstocks1](adanos_market_sentiment_api/models/unions/response422_gettrendingstocks1.py)</code> |
+| 422 | <code>[Response422GettrendingstocksGetTrendingStocks](adanos_market_sentiment_api/models/unions/response422_gettrendingstocks_get_trending_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -5552,7 +5552,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | Status | `error` is |
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
-| 422 | <code>[Response422Searchstocks1](adanos_market_sentiment_api/models/unions/response422_searchstocks1.py)</code> |
+| 422 | <code>[Response422SearchstocksSearchStocks](adanos_market_sentiment_api/models/unions/response422_searchstocks_search_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -5648,7 +5648,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 400 | <code>[CompareLimitError](adanos_market_sentiment_api/models/compare_limit_error.py)</code> |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Comparexstocks1](adanos_market_sentiment_api/models/unions/response422_comparexstocks1.py)</code> |
+| 422 | <code>[Response422ComparexstocksCompareXStocks](adanos_market_sentiment_api/models/unions/response422_comparexstocks_compare_x_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -5742,7 +5742,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getxmarketsentiment1](adanos_market_sentiment_api/models/unions/response422_getxmarketsentiment1.py)</code> |
+| 422 | <code>[Response422GetxmarketsentimentGetXMarketSentiment](adanos_market_sentiment_api/models/unions/response422_getxmarketsentiment_get_x_market_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -5919,7 +5919,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 404, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getxstockexplanation1](adanos_market_sentiment_api/models/unions/response422_getxstockexplanation1.py)</code> |
+| 422 | <code>[Response422GetxstockexplanationGetXStockExplanation](adanos_market_sentiment_api/models/unions/response422_getxstockexplanation_get_x_stock_explanation.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | 503 | <code>Any</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
@@ -6019,7 +6019,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getxstockrawmentions1](adanos_market_sentiment_api/models/unions/response422_getxstockrawmentions1.py)</code> |
+| 422 | <code>[Response422GetxstockrawmentionsGetXStockRawMentions](adanos_market_sentiment_api/models/unions/response422_getxstockrawmentions_get_x_stock_raw_mentions.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -6118,7 +6118,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
 | 404 | <code>[UnsupportedAssetError](adanos_market_sentiment_api/models/unsupported_asset_error.py)</code> |
-| 422 | <code>[Response422Getxstocksentiment1](adanos_market_sentiment_api/models/unions/response422_getxstocksentiment1.py)</code> |
+| 422 | <code>[Response422GetxstocksentimentGetXStockSentiment](adanos_market_sentiment_api/models/unions/response422_getxstocksentiment_get_x_stock_sentiment.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -6213,7 +6213,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getxtrendingcountries1](adanos_market_sentiment_api/models/unions/response422_getxtrendingcountries1.py)</code> |
+| 422 | <code>[Response422GetxtrendingcountriesGetXTrendingCountries](adanos_market_sentiment_api/models/unions/response422_getxtrendingcountries_get_x_trending_countries.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -6308,7 +6308,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getxtrendingsectors1](adanos_market_sentiment_api/models/unions/response422_getxtrendingsectors1.py)</code> |
+| 422 | <code>[Response422GetxtrendingsectorsGetXTrendingSectors](adanos_market_sentiment_api/models/unions/response422_getxtrendingsectors_get_x_trending_sectors.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -6403,7 +6403,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
 | 403 | <code>[HistoricalLimitError](adanos_market_sentiment_api/models/historical_limit_error.py)</code> |
-| 422 | <code>[Response422Getxtrendingstocks1](adanos_market_sentiment_api/models/unions/response422_getxtrendingstocks1.py)</code> |
+| 422 | <code>[Response422GetxtrendingstocksGetXTrendingStocks](adanos_market_sentiment_api/models/unions/response422_getxtrendingstocks_get_x_trending_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 
@@ -6487,7 +6487,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 | Status | `error` is |
 | --- | --- |
 | 401, 503, 504 | <code>[ErrorResponse](adanos_market_sentiment_api/models/error_response.py)</code> |
-| 422 | <code>[Response422Searchxstocks1](adanos_market_sentiment_api/models/unions/response422_searchxstocks1.py)</code> |
+| 422 | <code>[Response422SearchxstocksSearchXStocks](adanos_market_sentiment_api/models/unions/response422_searchxstocks_search_x_stocks.py)</code> |
 | 429 | <code>[RateLimitError](adanos_market_sentiment_api/models/rate_limit_error.py)</code> |
 | anything unmapped | <code>[RawError](adanos_market_sentiment_api/core/results.py)</code> |
 

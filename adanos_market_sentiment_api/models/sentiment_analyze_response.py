@@ -4,7 +4,10 @@ from typing_extensions import TypedDict
 
 from ..core import SdkBaseModel
 from .enums.sentiment_label import SentimentLabelOrStr
-from .sentiment_components2 import SentimentComponents2, SentimentComponents2Dict
+from .sentiment_components_sentiment_analyze_response import (
+    SentimentComponentsSentimentAnalyzeResponse,
+    SentimentComponentsSentimentAnalyzeResponseDict,
+)
 
 
 class SentimentAnalyzeResponse(SdkBaseModel):
@@ -19,7 +22,7 @@ class SentimentAnalyzeResponse(SdkBaseModel):
     sentiment_label: SentimentLabelOrStr
     """Adanos three-class sentiment label, matching top_mentions payloads"""
 
-    components: SentimentComponents2
+    components: SentimentComponentsSentimentAnalyzeResponse
     """Whitelisted finance sentiment engine components"""
 
 
@@ -27,4 +30,4 @@ class SentimentAnalyzeResponseDict(TypedDict):
     text: str
     sentiment_score: float
     sentiment_label: SentimentLabelOrStr
-    components: SentimentComponents2Dict
+    components: SentimentComponentsSentimentAnalyzeResponseDict

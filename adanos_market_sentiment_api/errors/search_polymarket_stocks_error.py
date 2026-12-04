@@ -6,10 +6,12 @@ from typing import Final, TypeAlias
 from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_searchpolymarketstocks1 import Response422Searchpolymarketstocks1
+from ..models.unions.response422_searchpolymarketstocks_search_polymarket_stocks import (
+    Response422SearchpolymarketstocksSearchPolymarketStocks,
+)
 
 SearchPolymarketStocksErrorBody: TypeAlias = (
-    ErrorResponse | Response422Searchpolymarketstocks1 | RateLimitError | RawError
+    ErrorResponse | Response422SearchpolymarketstocksSearchPolymarketStocks | RateLimitError | RawError
 )
 
 
@@ -20,7 +22,7 @@ class _SearchPolymarketStocksError:
             case 401 | 503 | 504:
                 return decode_json[ErrorResponse](content)
             case 422:
-                return decode_json[Response422Searchpolymarketstocks1](content)
+                return decode_json[Response422SearchpolymarketstocksSearchPolymarketStocks](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

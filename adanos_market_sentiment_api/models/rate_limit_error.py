@@ -3,15 +3,18 @@ from __future__ import annotations
 from typing_extensions import TypedDict
 
 from ..core import SdkBaseModel
-from .rate_limit_error_detail2 import RateLimitErrorDetail2, RateLimitErrorDetail2Dict
+from .rate_limit_error_detail_variant_umschp import (
+    RateLimitErrorDetailVariantUmschp,
+    RateLimitErrorDetailVariantUmschpDict,
+)
 
 
 class RateLimitError(SdkBaseModel):
     """Error response for rate-limit exceeded responses."""
 
-    detail: RateLimitErrorDetail2
+    detail: RateLimitErrorDetailVariantUmschp
     """Structured rate-limit details"""
 
 
 class RateLimitErrorDict(TypedDict):
-    detail: RateLimitErrorDetail2Dict
+    detail: RateLimitErrorDetailVariantUmschpDict

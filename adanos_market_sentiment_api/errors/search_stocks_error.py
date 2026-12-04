@@ -6,9 +6,9 @@ from typing import Final, TypeAlias
 from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_searchstocks1 import Response422Searchstocks1
+from ..models.unions.response422_searchstocks_search_stocks import Response422SearchstocksSearchStocks
 
-SearchStocksErrorBody: TypeAlias = ErrorResponse | Response422Searchstocks1 | RateLimitError | RawError
+SearchStocksErrorBody: TypeAlias = ErrorResponse | Response422SearchstocksSearchStocks | RateLimitError | RawError
 
 
 @dataclass(frozen=True, slots=True)
@@ -18,7 +18,7 @@ class _SearchStocksError:
             case 401 | 503 | 504:
                 return decode_json[ErrorResponse](content)
             case 422:
-                return decode_json[Response422Searchstocks1](content)
+                return decode_json[Response422SearchstocksSearchStocks](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

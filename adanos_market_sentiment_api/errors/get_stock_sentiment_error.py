@@ -7,14 +7,16 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getstocksentiment1 import Response422Getstocksentiment1
+from ..models.unions.response422_getstocksentiment_get_stock_sentiment import (
+    Response422GetstocksentimentGetStockSentiment,
+)
 from ..models.unsupported_asset_error import UnsupportedAssetError
 
 GetStockSentimentErrorBody: TypeAlias = (
     ErrorResponse
     | HistoricalLimitError
     | UnsupportedAssetError
-    | Response422Getstocksentiment1
+    | Response422GetstocksentimentGetStockSentiment
     | RateLimitError
     | RawError
 )
@@ -31,7 +33,7 @@ class _GetStockSentimentError:
             case 404:
                 return decode_json[UnsupportedAssetError](content)
             case 422:
-                return decode_json[Response422Getstocksentiment1](content)
+                return decode_json[Response422GetstocksentimentGetStockSentiment](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

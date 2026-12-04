@@ -7,10 +7,17 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getredditcryptotrending1 import Response422Getredditcryptotrending1
+from ..models.unions.response422_getredditcryptotrending_get_reddit_crypto_trending import (
+    Response422GetredditcryptotrendingGetRedditCryptoTrending,
+)
 
 GetRedditCryptoTrendingErrorBody: TypeAlias = (
-    ErrorResponse | HistoricalLimitError | Any | Response422Getredditcryptotrending1 | RateLimitError | RawError
+    ErrorResponse
+    | HistoricalLimitError
+    | Any
+    | Response422GetredditcryptotrendingGetRedditCryptoTrending
+    | RateLimitError
+    | RawError
 )
 
 
@@ -25,7 +32,7 @@ class _GetRedditCryptoTrendingError:
             case 404:
                 return decode_json[Any](content)
             case 422:
-                return decode_json[Response422Getredditcryptotrending1](content)
+                return decode_json[Response422GetredditcryptotrendingGetRedditCryptoTrending](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

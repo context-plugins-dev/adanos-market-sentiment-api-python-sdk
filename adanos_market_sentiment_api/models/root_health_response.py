@@ -6,7 +6,7 @@ from typing_extensions import NotRequired, TypedDict
 
 from ..core import SdkBaseModel
 from .enums.status import StatusOrStr
-from .root_health_summary2 import RootHealthSummary2, RootHealthSummary2Dict
+from .root_health_summary_variant_vsjtzk import RootHealthSummaryVariantVsjtzk, RootHealthSummaryVariantVsjtzkDict
 
 
 class RootHealthResponse(SdkBaseModel):
@@ -21,10 +21,10 @@ class RootHealthResponse(SdkBaseModel):
     version: str
     """Service version"""
 
-    summary: RootHealthSummary2
+    summary: RootHealthSummaryVariantVsjtzk
     """Aggregated health counts"""
 
-    services: dict[str, Any]
+    services: dict[str, dict[str, Any]]
     """Per-platform health payloads keyed by service identifier"""
 
 
@@ -32,5 +32,5 @@ class RootHealthResponseDict(TypedDict):
     status: StatusOrStr
     service: NotRequired[str]
     version: str
-    summary: RootHealthSummary2Dict
-    services: dict[str, Any]
+    summary: RootHealthSummaryVariantVsjtzkDict
+    services: dict[str, dict[str, Any]]

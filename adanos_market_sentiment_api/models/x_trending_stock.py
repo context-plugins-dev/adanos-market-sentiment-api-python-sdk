@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .enums.trend6 import Trend6OrStr
+from .enums.trend_x_trending_stock import TrendXTrendingStockOrStr
 
 
 class XTrendingStock(SdkBaseModel):
@@ -22,7 +22,7 @@ class XTrendingStock(SdkBaseModel):
     """Buzz score from tweet activity. Components: mentions (20), sentiment (20), quality (10), author diversity (14)
     and trend (-10 to +20). Asymptotic scaling caps at 100."""
 
-    trend: Trend6OrStr
+    trend: TrendXTrendingStockOrStr
     """Activity momentum over the current 3 UTC days vs previous 3 UTC days, not price movement."""
 
     mentions: int
@@ -52,7 +52,7 @@ class XTrendingStockDict(TypedDict):
     ticker: str
     company_name: NotRequired[str]
     buzz_score: float
-    trend: Trend6OrStr
+    trend: TrendXTrendingStockOrStr
     mentions: int
     sentiment_score: NotRequired[float]
     bullish_pct: NotRequired[int]

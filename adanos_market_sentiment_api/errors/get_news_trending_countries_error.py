@@ -7,10 +7,17 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getnewstrendingcountries1 import Response422Getnewstrendingcountries1
+from ..models.unions.response422_getnewstrendingcountries_get_news_trending_countries import (
+    Response422GetnewstrendingcountriesGetNewsTrendingCountries,
+)
 
 GetNewsTrendingCountriesErrorBody: TypeAlias = (
-    ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingcountries1 | RateLimitError | RawError
+    ErrorResponse
+    | HistoricalLimitError
+    | Any
+    | Response422GetnewstrendingcountriesGetNewsTrendingCountries
+    | RateLimitError
+    | RawError
 )
 
 
@@ -25,7 +32,7 @@ class _GetNewsTrendingCountriesError:
             case 404:
                 return decode_json[Any](content)
             case 422:
-                return decode_json[Response422Getnewstrendingcountries1](content)
+                return decode_json[Response422GetnewstrendingcountriesGetNewsTrendingCountries](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

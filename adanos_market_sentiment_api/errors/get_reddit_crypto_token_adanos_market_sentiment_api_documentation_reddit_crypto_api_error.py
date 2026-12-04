@@ -7,14 +7,16 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getredditcryptotoken1 import Response422Getredditcryptotoken1
+from ..models.unions.response422_getredditcryptotoken_get_reddit_crypto_token import (
+    Response422GetredditcryptotokenGetRedditCryptoToken,
+)
 from ..models.unsupported_asset_error import UnsupportedAssetError
 
 GetRedditCryptoTokenAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody: TypeAlias = (
     ErrorResponse
     | HistoricalLimitError
     | UnsupportedAssetError
-    | Response422Getredditcryptotoken1
+    | Response422GetredditcryptotokenGetRedditCryptoToken
     | RateLimitError
     | RawError
 )
@@ -33,7 +35,7 @@ class _GetRedditCryptoTokenAdanosMarketSentimentApiDocumentationRedditCryptoApiE
             case 404:
                 return decode_json[UnsupportedAssetError](content)
             case 422:
-                return decode_json[Response422Getredditcryptotoken1](content)
+                return decode_json[Response422GetredditcryptotokenGetRedditCryptoToken](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

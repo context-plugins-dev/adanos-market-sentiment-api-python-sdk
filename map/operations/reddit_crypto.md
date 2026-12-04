@@ -17,7 +17,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoCompareResponse`
 - **Returns (raw)**: `ApiResult[CryptoCompareResponse, CompareRedditCryptoTokensErrorBody]`
 - **Error**: `CompareRedditCryptoTokensErrorBody` — **Case A (typed)**
-- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Compareredditcryptotokens1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422CompareredditcryptotokensCompareRedditCryptoTokens` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -26,7 +26,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `CompareLimitError` | `adanos_market_sentiment_api/models/compare_limit_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Compareredditcryptotokens1` | `adanos_market_sentiment_api/models/unions/response422_compareredditcryptotokens1.py` |
+| `Response422CompareredditcryptotokensCompareRedditCryptoTokens` | `adanos_market_sentiment_api/models/unions/response422_compareredditcryptotokens_compare_reddit_crypto_tokens.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.compare_reddit_crypto_tokens_adanos_market_sentiment_api_documentation_reddit_crypto_api
@@ -40,7 +40,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoCompareResponse`
 - **Returns (raw)**: `ApiResult[CryptoCompareResponse, CompareRedditCryptoTokensAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody]`
 - **Error**: `CompareRedditCryptoTokensAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody` — **Case A (typed)**
-- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Compareredditcryptotokens1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422CompareredditcryptotokensCompareRedditCryptoTokens` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -49,7 +49,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `CompareLimitError` | `adanos_market_sentiment_api/models/compare_limit_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Compareredditcryptotokens1` | `adanos_market_sentiment_api/models/unions/response422_compareredditcryptotokens1.py` |
+| `Response422CompareredditcryptotokensCompareRedditCryptoTokens` | `adanos_market_sentiment_api/models/unions/response422_compareredditcryptotokens_compare_reddit_crypto_tokens.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.get_reddit_crypto_market_sentiment
@@ -62,7 +62,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoMarketSentimentResponse`
 - **Returns (raw)**: `ApiResult[CryptoMarketSentimentResponse, GetRedditCryptoMarketSentimentErrorBody]`
 - **Error**: `GetRedditCryptoMarketSentimentErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getredditcryptomarketsentiment1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -70,7 +70,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetRedditCryptoMarketSentimentErrorBody` | `adanos_market_sentiment_api/errors/get_reddit_crypto_market_sentiment_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getredditcryptomarketsentiment1` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptomarketsentiment1.py` |
+| `Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptomarketsentiment_get_reddit_crypto_market_sentiment.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.get_reddit_crypto_market_sentiment_adanos_market_sentiment_api_documentation_reddit_crypto_api
@@ -83,7 +83,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoMarketSentimentResponse`
 - **Returns (raw)**: `ApiResult[CryptoMarketSentimentResponse, GetRedditCryptoMarketSentimentAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody]`
 - **Error**: `GetRedditCryptoMarketSentimentAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getredditcryptomarketsentiment1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -91,7 +91,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetRedditCryptoMarketSentimentAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody` | `adanos_market_sentiment_api/errors/get_reddit_crypto_market_sentiment_adanos_market_sentiment_api_documentation_reddit_crypto_api_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getredditcryptomarketsentiment1` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptomarketsentiment1.py` |
+| `Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptomarketsentiment_get_reddit_crypto_market_sentiment.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.get_reddit_crypto_stats
@@ -123,7 +123,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoTokenSentiment`
 - **Returns (raw)**: `ApiResult[CryptoTokenSentiment, GetRedditCryptoTokenErrorBody]`
 - **Error**: `GetRedditCryptoTokenErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422Getredditcryptotoken1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422GetredditcryptotokenGetRedditCryptoToken` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -132,7 +132,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
 | `UnsupportedAssetError` | `adanos_market_sentiment_api/models/unsupported_asset_error.py` |
-| `Response422Getredditcryptotoken1` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotoken1.py` |
+| `Response422GetredditcryptotokenGetRedditCryptoToken` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotoken_get_reddit_crypto_token.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.get_reddit_crypto_token_mentions
@@ -146,7 +146,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoRawMentionsResponse`
 - **Returns (raw)**: `ApiResult[CryptoRawMentionsResponse, GetRedditCryptoTokenMentionsErrorBody]`
 - **Error**: `GetRedditCryptoTokenMentionsErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getredditcryptotokenmentions1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -154,7 +154,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetRedditCryptoTokenMentionsErrorBody` | `adanos_market_sentiment_api/errors/get_reddit_crypto_token_mentions_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getredditcryptotokenmentions1` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotokenmentions1.py` |
+| `Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotokenmentions_get_reddit_crypto_token_mentions.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.get_reddit_crypto_token_mentions_adanos_market_sentiment_api_documentation_reddit_crypto_api
@@ -168,7 +168,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoRawMentionsResponse`
 - **Returns (raw)**: `ApiResult[CryptoRawMentionsResponse, GetRedditCryptoTokenMentionsAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody]`
 - **Error**: `GetRedditCryptoTokenMentionsAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getredditcryptotokenmentions1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -176,7 +176,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetRedditCryptoTokenMentionsAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody` | `adanos_market_sentiment_api/errors/get_reddit_crypto_token_mentions_adanos_market_sentiment_api_documentation_reddit_crypto_api_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getredditcryptotokenmentions1` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotokenmentions1.py` |
+| `Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotokenmentions_get_reddit_crypto_token_mentions.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.get_reddit_crypto_token_adanos_market_sentiment_api_documentation_reddit_crypto_api
@@ -190,7 +190,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoTokenSentiment`
 - **Returns (raw)**: `ApiResult[CryptoTokenSentiment, GetRedditCryptoTokenAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody]`
 - **Error**: `GetRedditCryptoTokenAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422Getredditcryptotoken1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422GetredditcryptotokenGetRedditCryptoToken` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -199,7 +199,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
 | `UnsupportedAssetError` | `adanos_market_sentiment_api/models/unsupported_asset_error.py` |
-| `Response422Getredditcryptotoken1` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotoken1.py` |
+| `Response422GetredditcryptotokenGetRedditCryptoToken` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotoken_get_reddit_crypto_token.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.get_reddit_crypto_trending
@@ -212,7 +212,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[CryptoTrendingToken]`
 - **Returns (raw)**: `ApiResult[list[CryptoTrendingToken], GetRedditCryptoTrendingErrorBody]`
 - **Error**: `GetRedditCryptoTrendingErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422Getredditcryptotrending1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422GetredditcryptotrendingGetRedditCryptoTrending` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -220,7 +220,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetRedditCryptoTrendingErrorBody` | `adanos_market_sentiment_api/errors/get_reddit_crypto_trending_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getredditcryptotrending1` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotrending1.py` |
+| `Response422GetredditcryptotrendingGetRedditCryptoTrending` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotrending_get_reddit_crypto_trending.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.get_reddit_crypto_trending_adanos_market_sentiment_api_documentation_reddit_crypto_api
@@ -233,7 +233,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[CryptoTrendingToken]`
 - **Returns (raw)**: `ApiResult[list[CryptoTrendingToken], GetRedditCryptoTrendingAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody]`
 - **Error**: `GetRedditCryptoTrendingAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422Getredditcryptotrending1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422GetredditcryptotrendingGetRedditCryptoTrending` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -241,7 +241,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetRedditCryptoTrendingAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody` | `adanos_market_sentiment_api/errors/get_reddit_crypto_trending_adanos_market_sentiment_api_documentation_reddit_crypto_api_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getredditcryptotrending1` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotrending1.py` |
+| `Response422GetredditcryptotrendingGetRedditCryptoTrending` | `adanos_market_sentiment_api/models/unions/response422_getredditcryptotrending_get_reddit_crypto_trending.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.search_reddit_crypto
@@ -255,14 +255,14 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoSearchResponse`
 - **Returns (raw)**: `ApiResult[CryptoSearchResponse, SearchRedditCryptoErrorBody]`
 - **Error**: `SearchRedditCryptoErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422Searchredditcrypto1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422SearchredditcryptoSearchRedditCrypto` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
 | `CryptoSearchResponse` | `adanos_market_sentiment_api/models/crypto_search_response.py` |
 | `SearchRedditCryptoErrorBody` | `adanos_market_sentiment_api/errors/search_reddit_crypto_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
-| `Response422Searchredditcrypto1` | `adanos_market_sentiment_api/models/unions/response422_searchredditcrypto1.py` |
+| `Response422SearchredditcryptoSearchRedditCrypto` | `adanos_market_sentiment_api/models/unions/response422_searchredditcrypto_search_reddit_crypto.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.reddit_crypto.search_reddit_crypto1
@@ -276,13 +276,13 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `CryptoSearchResponse`
 - **Returns (raw)**: `ApiResult[CryptoSearchResponse, SearchRedditCrypto1ErrorBody]`
 - **Error**: `SearchRedditCrypto1ErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422Searchredditcrypto1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422SearchredditcryptoSearchRedditCrypto` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
 | `CryptoSearchResponse` | `adanos_market_sentiment_api/models/crypto_search_response.py` |
 | `SearchRedditCrypto1ErrorBody` | `adanos_market_sentiment_api/errors/search_reddit_crypto1_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
-| `Response422Searchredditcrypto1` | `adanos_market_sentiment_api/models/unions/response422_searchredditcrypto1.py` |
+| `Response422SearchredditcryptoSearchRedditCrypto` | `adanos_market_sentiment_api/models/unions/response422_searchredditcrypto_search_reddit_crypto.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 

@@ -77,7 +77,7 @@ class XTwitterStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
                 list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
-                Response422Comparexstocks1 | RateLimitError | RawError``."""
+                Response422ComparexstocksCompareXStocks | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.compare_x_stocks(tickers, from_=from_, to=to, request_options=request_options)
         )
@@ -110,8 +110,8 @@ class XTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxmarketsentimentGetXMarketSentiment |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_x_market_sentiment(from_=from_, to=to, request_options=request_options)
         )
@@ -161,7 +161,8 @@ class XTwitterStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Explanation or database service unavailable Analytics request deadline exceeded Resource not
                 found or no data available for the requested asset/window ``error`` is ``ErrorResponse |
-                HistoricalLimitError | Response422Getxstockexplanation1 | RateLimitError | Any | RawError``."""
+                HistoricalLimitError | Response422GetxstockexplanationGetXStockExplanation | RateLimitError | Any |
+                RawError``."""
         return unwrap(self._with_raw_response.get_x_stock_explanation(ticker, request_options=request_options))
 
     def get_x_stock_raw_mentions(
@@ -202,8 +203,8 @@ class XTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxstockrawmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxstockrawmentionsGetXStockRawMentions |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_x_stock_raw_mentions(
                 ticker, from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -246,7 +247,7 @@ class XTwitterStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported ticker
                 ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getxstocksentiment1 | RateLimitError | RawError``."""
+                Response422GetxstocksentimentGetXStockSentiment | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_x_stock_sentiment(ticker, from_=from_, to=to, request_options=request_options)
         )
@@ -287,8 +288,8 @@ class XTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxtrendingcountries1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxtrendingcountriesGetXTrendingCountries |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_x_trending_countries(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -331,8 +332,8 @@ class XTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxtrendingsectors1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxtrendingsectorsGetXTrendingSectors |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_x_trending_sectors(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -376,8 +377,8 @@ class XTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxtrendingstocks1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxtrendingstocksGetXTrendingStocks |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_x_trending_stocks(
                 from_=from_, to=to, limit=limit, offset=offset, type_=type_, request_options=request_options
@@ -403,7 +404,7 @@ class XTwitterStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchxstocks1 | RateLimitError | RawError``."""
+                Response422SearchxstocksSearchXStocks | RateLimitError | RawError``."""
         return unwrap(self._with_raw_response.search_x_stocks(q, limit=limit, request_options=request_options))
 
     @property
@@ -447,7 +448,7 @@ class AsyncXTwitterStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
                 list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
-                Response422Comparexstocks1 | RateLimitError | RawError``."""
+                Response422ComparexstocksCompareXStocks | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.compare_x_stocks(tickers, from_=from_, to=to, request_options=request_options)
         )
@@ -484,8 +485,8 @@ class AsyncXTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxmarketsentimentGetXMarketSentiment |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_x_market_sentiment(from_=from_, to=to, request_options=request_options)
         )
@@ -535,7 +536,8 @@ class AsyncXTwitterStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Explanation or database service unavailable Analytics request deadline exceeded Resource not
                 found or no data available for the requested asset/window ``error`` is ``ErrorResponse |
-                HistoricalLimitError | Response422Getxstockexplanation1 | RateLimitError | Any | RawError``."""
+                HistoricalLimitError | Response422GetxstockexplanationGetXStockExplanation | RateLimitError | Any |
+                RawError``."""
         return unwrap(await self._with_raw_response.get_x_stock_explanation(ticker, request_options=request_options))
 
     async def get_x_stock_raw_mentions(
@@ -576,8 +578,8 @@ class AsyncXTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxstockrawmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxstockrawmentionsGetXStockRawMentions |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_x_stock_raw_mentions(
                 ticker, from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -620,7 +622,7 @@ class AsyncXTwitterStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported ticker
                 ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getxstocksentiment1 | RateLimitError | RawError``."""
+                Response422GetxstocksentimentGetXStockSentiment | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_x_stock_sentiment(
                 ticker, from_=from_, to=to, request_options=request_options
@@ -663,8 +665,8 @@ class AsyncXTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxtrendingcountries1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxtrendingcountriesGetXTrendingCountries |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_x_trending_countries(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -707,8 +709,8 @@ class AsyncXTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxtrendingsectors1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxtrendingsectorsGetXTrendingSectors |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_x_trending_sectors(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -752,8 +754,8 @@ class AsyncXTwitterStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getxtrendingstocks1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetxtrendingstocksGetXTrendingStocks |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_x_trending_stocks(
                 from_=from_, to=to, limit=limit, offset=offset, type_=type_, request_options=request_options
@@ -779,7 +781,7 @@ class AsyncXTwitterStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchxstocks1 | RateLimitError | RawError``."""
+                Response422SearchxstocksSearchXStocks | RateLimitError | RawError``."""
         return unwrap(await self._with_raw_response.search_x_stocks(q, limit=limit, request_options=request_options))
 
     @property
@@ -821,7 +823,9 @@ class XTwitterStocksWithRawResponse(SecuredRawResponse[RawClient, Server, AuthSc
                 "/x/stocks/v1/compare"
             ),
             query_params=[
-                param[str]("tickers", tickers), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("tickers", tickers),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=json_decoder[XCompareResponse],
@@ -1231,7 +1235,9 @@ class AsyncXTwitterStocksWithRawResponse(SecuredRawResponse[AsyncRawClient, Serv
                 "/x/stocks/v1/compare"
             ),
             query_params=[
-                param[str]("tickers", tickers), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("tickers", tickers),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=async_json_decoder[XCompareResponse],

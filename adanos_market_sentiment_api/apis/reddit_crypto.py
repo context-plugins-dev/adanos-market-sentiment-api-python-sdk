@@ -100,7 +100,7 @@ class RedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
                 list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
-                Response422Compareredditcryptotokens1 | RateLimitError | RawError``."""
+                Response422CompareredditcryptotokensCompareRedditCryptoTokens | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.compare_reddit_crypto_tokens(
                 symbols, from_=from_, to=to, request_options=request_options
@@ -140,7 +140,7 @@ class RedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
                 list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
-                Response422Compareredditcryptotokens1 | RateLimitError | RawError``."""
+                Response422CompareredditcryptotokensCompareRedditCryptoTokens | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.compare_reddit_crypto_tokens_adanos_market_sentiment_api_documentation_reddit_crypto_api(
                 symbols, from_=from_, to=to, days=days, request_options=request_options
@@ -178,7 +178,8 @@ class RedditCrypto:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditcryptomarketsentiment1 | RateLimitError |
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment | RateLimitError |
                 RawError``."""
         return unwrap(
             self._with_raw_response.get_reddit_crypto_market_sentiment(
@@ -225,7 +226,8 @@ class RedditCrypto:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditcryptomarketsentiment1 | RateLimitError |
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment | RateLimitError |
                 RawError``."""
         return unwrap(
             self._with_raw_response.get_reddit_crypto_market_sentiment_adanos_market_sentiment_api_documentation_reddit_crypto_api(
@@ -291,7 +293,7 @@ class RedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported crypto
                 symbol ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getredditcryptotoken1 | RateLimitError | RawError``."""
+                Response422GetredditcryptotokenGetRedditCryptoToken | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_reddit_crypto_token(symbol, from_=from_, to=to, request_options=request_options)
         )
@@ -337,8 +339,8 @@ class RedditCrypto:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditcryptotokenmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_reddit_crypto_token_mentions(
                 symbol,
@@ -394,8 +396,8 @@ class RedditCrypto:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditcryptotokenmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_reddit_crypto_token_mentions_adanos_market_sentiment_api_documentation_reddit_crypto_api(
                 symbol,
@@ -448,7 +450,7 @@ class RedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported crypto
                 symbol ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getredditcryptotoken1 | RateLimitError | RawError``."""
+                Response422GetredditcryptotokenGetRedditCryptoToken | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_reddit_crypto_token_adanos_market_sentiment_api_documentation_reddit_crypto_api(
                 symbol, from_=from_, to=to, days=days, request_options=request_options
@@ -492,7 +494,7 @@ class RedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending crypto
                 tokens found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
-                Response422Getredditcryptotrending1 | RateLimitError | RawError``."""
+                Response422GetredditcryptotrendingGetRedditCryptoTrending | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_reddit_crypto_trending(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -538,7 +540,7 @@ class RedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending crypto
                 tokens found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
-                Response422Getredditcryptotrending1 | RateLimitError | RawError``."""
+                Response422GetredditcryptotrendingGetRedditCryptoTrending | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_reddit_crypto_trending_adanos_market_sentiment_api_documentation_reddit_crypto_api(
                 from_=from_, to=to, days=days, limit=limit, offset=offset, request_options=request_options
@@ -564,7 +566,7 @@ class RedditCrypto:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchredditcrypto1 | RateLimitError | RawError``."""
+                Response422SearchredditcryptoSearchRedditCrypto | RateLimitError | RawError``."""
         return unwrap(self._with_raw_response.search_reddit_crypto(q, limit=limit, request_options=request_options))
 
     def search_reddit_crypto1(
@@ -586,7 +588,7 @@ class RedditCrypto:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchredditcrypto1 | RateLimitError | RawError``."""
+                Response422SearchredditcryptoSearchRedditCrypto | RateLimitError | RawError``."""
         return unwrap(self._with_raw_response.search_reddit_crypto1(q, limit=limit, request_options=request_options))
 
     @property
@@ -630,7 +632,7 @@ class AsyncRedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
                 list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
-                Response422Compareredditcryptotokens1 | RateLimitError | RawError``."""
+                Response422CompareredditcryptotokensCompareRedditCryptoTokens | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.compare_reddit_crypto_tokens(
                 symbols, from_=from_, to=to, request_options=request_options
@@ -670,7 +672,7 @@ class AsyncRedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
                 list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
-                Response422Compareredditcryptotokens1 | RateLimitError | RawError``."""
+                Response422CompareredditcryptotokensCompareRedditCryptoTokens | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.compare_reddit_crypto_tokens_adanos_market_sentiment_api_documentation_reddit_crypto_api(
                 symbols, from_=from_, to=to, days=days, request_options=request_options
@@ -712,7 +714,8 @@ class AsyncRedditCrypto:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditcryptomarketsentiment1 | RateLimitError |
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment | RateLimitError |
                 RawError``."""
         return unwrap(
             await self._with_raw_response.get_reddit_crypto_market_sentiment(
@@ -759,7 +762,8 @@ class AsyncRedditCrypto:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditcryptomarketsentiment1 | RateLimitError |
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetredditcryptomarketsentimentGetRedditCryptoMarketSentiment | RateLimitError |
                 RawError``."""
         return unwrap(
             await self._with_raw_response.get_reddit_crypto_market_sentiment_adanos_market_sentiment_api_documentation_reddit_crypto_api(
@@ -827,7 +831,7 @@ class AsyncRedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported crypto
                 symbol ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getredditcryptotoken1 | RateLimitError | RawError``."""
+                Response422GetredditcryptotokenGetRedditCryptoToken | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_reddit_crypto_token(
                 symbol, from_=from_, to=to, request_options=request_options
@@ -875,8 +879,8 @@ class AsyncRedditCrypto:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditcryptotokenmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_reddit_crypto_token_mentions(
                 symbol,
@@ -932,8 +936,8 @@ class AsyncRedditCrypto:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditcryptotokenmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_reddit_crypto_token_mentions_adanos_market_sentiment_api_documentation_reddit_crypto_api(
                 symbol,
@@ -986,7 +990,7 @@ class AsyncRedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported crypto
                 symbol ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getredditcryptotoken1 | RateLimitError | RawError``."""
+                Response422GetredditcryptotokenGetRedditCryptoToken | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_reddit_crypto_token_adanos_market_sentiment_api_documentation_reddit_crypto_api(
                 symbol, from_=from_, to=to, days=days, request_options=request_options
@@ -1030,7 +1034,7 @@ class AsyncRedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending crypto
                 tokens found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
-                Response422Getredditcryptotrending1 | RateLimitError | RawError``."""
+                Response422GetredditcryptotrendingGetRedditCryptoTrending | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_reddit_crypto_trending(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -1076,7 +1080,7 @@ class AsyncRedditCrypto:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending crypto
                 tokens found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
-                Response422Getredditcryptotrending1 | RateLimitError | RawError``."""
+                Response422GetredditcryptotrendingGetRedditCryptoTrending | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_reddit_crypto_trending_adanos_market_sentiment_api_documentation_reddit_crypto_api(
                 from_=from_, to=to, days=days, limit=limit, offset=offset, request_options=request_options
@@ -1102,7 +1106,7 @@ class AsyncRedditCrypto:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchredditcrypto1 | RateLimitError | RawError``."""
+                Response422SearchredditcryptoSearchRedditCrypto | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.search_reddit_crypto(q, limit=limit, request_options=request_options)
         )
@@ -1126,7 +1130,7 @@ class AsyncRedditCrypto:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchredditcrypto1 | RateLimitError | RawError``."""
+                Response422SearchredditcryptoSearchRedditCrypto | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.search_reddit_crypto1(q, limit=limit, request_options=request_options)
         )
@@ -1170,7 +1174,9 @@ class RedditCryptoWithRawResponse(SecuredRawResponse[RawClient, Server, AuthSche
                 "/reddit/crypto/v1/compare"
             ),
             query_params=[
-                param[str]("symbols", symbols), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("symbols", symbols),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=json_decoder[CryptoCompareResponse],
@@ -1306,7 +1312,9 @@ class RedditCryptoWithRawResponse(SecuredRawResponse[RawClient, Server, AuthSche
                 "/market-sentiment"
             ),
             query_params=[
-                param[Date | None]("from", from_), param[Date | None]("to", to), param[int | None]("days", days)
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
+                param[int | None]("days", days),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=json_decoder[CryptoMarketSentimentResponse],
@@ -1548,7 +1556,9 @@ class RedditCryptoWithRawResponse(SecuredRawResponse[RawClient, Server, AuthSche
             ),
             path_params=[param[str]("symbol", symbol)],
             query_params=[
-                param[Date | None]("from", from_), param[Date | None]("to", to), param[int | None]("days", days)
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
+                param[int | None]("days", days),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=json_decoder[CryptoTokenSentiment],
@@ -1744,7 +1754,9 @@ class AsyncRedditCryptoWithRawResponse(SecuredRawResponse[AsyncRawClient, Server
                 "/reddit/crypto/v1/compare"
             ),
             query_params=[
-                param[str]("symbols", symbols), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("symbols", symbols),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=async_json_decoder[CryptoCompareResponse],
@@ -1884,7 +1896,9 @@ class AsyncRedditCryptoWithRawResponse(SecuredRawResponse[AsyncRawClient, Server
                 "/market-sentiment"
             ),
             query_params=[
-                param[Date | None]("from", from_), param[Date | None]("to", to), param[int | None]("days", days)
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
+                param[int | None]("days", days),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=async_json_decoder[CryptoMarketSentimentResponse],
@@ -2126,7 +2140,9 @@ class AsyncRedditCryptoWithRawResponse(SecuredRawResponse[AsyncRawClient, Server
             ),
             path_params=[param[str]("symbol", symbol)],
             query_params=[
-                param[Date | None]("from", from_), param[Date | None]("to", to), param[int | None]("days", days)
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
+                param[int | None]("days", days),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=async_json_decoder[CryptoTokenSentiment],

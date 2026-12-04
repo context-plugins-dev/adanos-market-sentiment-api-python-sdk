@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .enums.market_status1 import MarketStatus1OrStr
+from .enums.market_status_polymarket_top_mention import MarketStatusPolymarketTopMentionOrStr
 
 
 class PolymarketTopMention(SdkBaseModel):
@@ -47,7 +47,7 @@ class PolymarketTopMention(SdkBaseModel):
     """Whether the representative market state is open; snapshot-backed rows use current state, historical daily
     examples use stored representative state"""
 
-    market_status: MarketStatus1OrStr
+    market_status: MarketStatusPolymarketTopMentionOrStr
     """Compact market status for this representative item; snapshot-backed rows use current state, historical daily
     examples use stored representative state"""
 
@@ -65,4 +65,4 @@ class PolymarketTopMentionDict(TypedDict):
     volume_24h: float
     end_date: NotRequired[str]
     active: bool
-    market_status: MarketStatus1OrStr
+    market_status: MarketStatusPolymarketTopMentionOrStr

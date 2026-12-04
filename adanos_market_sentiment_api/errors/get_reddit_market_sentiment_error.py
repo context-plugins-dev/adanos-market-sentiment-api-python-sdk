@@ -7,10 +7,16 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getredditmarketsentiment1 import Response422Getredditmarketsentiment1
+from ..models.unions.response422_getredditmarketsentiment_get_reddit_market_sentiment import (
+    Response422GetredditmarketsentimentGetRedditMarketSentiment,
+)
 
 GetRedditMarketSentimentErrorBody: TypeAlias = (
-    ErrorResponse | HistoricalLimitError | Response422Getredditmarketsentiment1 | RateLimitError | RawError
+    ErrorResponse
+    | HistoricalLimitError
+    | Response422GetredditmarketsentimentGetRedditMarketSentiment
+    | RateLimitError
+    | RawError
 )
 
 
@@ -23,7 +29,7 @@ class _GetRedditMarketSentimentError:
             case 403:
                 return decode_json[HistoricalLimitError](content)
             case 422:
-                return decode_json[Response422Getredditmarketsentiment1](content)
+                return decode_json[Response422GetredditmarketsentimentGetRedditMarketSentiment](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

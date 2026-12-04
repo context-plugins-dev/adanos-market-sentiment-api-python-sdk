@@ -40,7 +40,7 @@ Construct `AdanosMarketSentimentApiClient` with keyword arguments, and call `clo
 ```python
 from adanos_market_sentiment_api import AdanosMarketSentimentApiClient
 
-client = AdanosMarketSentimentApiClient(api_key_auth="YOUR_API_KEY", environment="production")
+client = AdanosMarketSentimentApiClient(api_key_auth="YOUR_API_KEY")
 
 # TODO: call endpoints here -- see api-reference.md
 
@@ -64,7 +64,7 @@ from adanos_market_sentiment_api import AsyncAdanosMarketSentimentApiClient
 
 
 async def main() -> None:
-    client = AsyncAdanosMarketSentimentApiClient(api_key_auth="YOUR_API_KEY", environment="production")
+    client = AsyncAdanosMarketSentimentApiClient(api_key_auth="YOUR_API_KEY")
     # TODO: call endpoints here, awaiting each -- see api-reference.md
     await client.aclose()
 
@@ -88,6 +88,14 @@ Two generated references cover the SDK; each answers a different question:
 | **[Raw API Reference](raw-api-reference.md)** | The same for the **raw** variant: `client.<group>.with_raw_response.<operation>(...)` returns `ApiResult[T, E]` and never raises for an API error. |
 
 Both API references carry every one of the 69 operations, with a sync and an async sample and a parameter table each.
+
+## Authentication
+
+Pass one keyword argument per security scheme the API declares, as the [Quick Start](#quick-start) samples do.
+
+- **A function instead of a value.** `api_key_auth` also takes a function, called on every request. On `AsyncAdanosMarketSentimentApiClient` it is an `async def`. It must return the credential: one that returns `None` raises `AuthSchemeError` before anything is sent, and so does an empty token or key, whether returned or passed directly.
+- **A missing credential.** A client builds with any subset of the credentials. Calling an operation whose credential is unset raises `AuthSchemeError` before anything is sent, naming the keyword to pass.
+- **From the environment.** A keyword left unset is read from the environment when the client is built: `api_key_auth` from `ADANOS_MARKET_SENTIMENT_API_API_KEY_AUTH`. A blank variable counts as unset, and a value passed in code always wins.
 
 ## SDK map
 

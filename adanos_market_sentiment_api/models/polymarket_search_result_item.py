@@ -4,7 +4,10 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .polymarket_search_summary1 import PolymarketSearchSummary1, PolymarketSearchSummary1Dict
+from .polymarket_search_summary_polymarket_search_result_item import (
+    PolymarketSearchSummaryPolymarketSearchResultItem,
+    PolymarketSearchSummaryPolymarketSearchResultItemDict,
+)
 
 
 class PolymarketSearchResultItem(SdkBaseModel):
@@ -32,7 +35,7 @@ class PolymarketSearchResultItem(SdkBaseModel):
     aliases: Optional[list[str]] = UNSET
     """Instrument Graph names and listing symbols the company is matched by"""
 
-    summary: PolymarketSearchSummary1
+    summary: PolymarketSearchSummaryPolymarketSearchResultItem
     """Last-7-days Polymarket summary for this asset"""
 
 
@@ -44,4 +47,4 @@ class PolymarketSearchResultItemDict(TypedDict):
     sector: NotRequired[str]
     country: NotRequired[str]
     aliases: NotRequired[list[str]]
-    summary: PolymarketSearchSummary1Dict
+    summary: PolymarketSearchSummaryPolymarketSearchResultItemDict

@@ -3,13 +3,16 @@ from __future__ import annotations
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .invalid_period_error_detail1 import InvalidPeriodErrorDetail1, InvalidPeriodErrorDetail1Dict
+from .invalid_period_error_detail_variant_lnrlwc import (
+    InvalidPeriodErrorDetailVariantLnrlwc,
+    InvalidPeriodErrorDetailVariantLnrlwcDict,
+)
 
 
 class Response422Getnewstrendingsectors(SdkBaseModel):
-    detail: Optional[InvalidPeriodErrorDetail1] = UNSET
+    detail: Optional[InvalidPeriodErrorDetailVariantLnrlwc] = UNSET
     """Structured error details"""
 
 
 class Response422GetnewstrendingsectorsDict(TypedDict):
-    detail: NotRequired[InvalidPeriodErrorDetail1Dict]
+    detail: NotRequired[InvalidPeriodErrorDetailVariantLnrlwcDict]

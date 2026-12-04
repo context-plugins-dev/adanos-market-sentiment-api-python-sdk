@@ -8,13 +8,15 @@ from ..models.compare_limit_error import CompareLimitError
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_comparepolymarketstocks1 import Response422Comparepolymarketstocks1
+from ..models.unions.response422_comparepolymarketstocks_compare_polymarket_stocks import (
+    Response422ComparepolymarketstocksComparePolymarketStocks,
+)
 
 ComparePolymarketStocksErrorBody: TypeAlias = (
     CompareLimitError
     | ErrorResponse
     | HistoricalLimitError
-    | Response422Comparepolymarketstocks1
+    | Response422ComparepolymarketstocksComparePolymarketStocks
     | RateLimitError
     | RawError
 )
@@ -31,7 +33,7 @@ class _ComparePolymarketStocksError:
             case 403:
                 return decode_json[HistoricalLimitError](content)
             case 422:
-                return decode_json[Response422Comparepolymarketstocks1](content)
+                return decode_json[Response422ComparepolymarketstocksComparePolymarketStocks](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

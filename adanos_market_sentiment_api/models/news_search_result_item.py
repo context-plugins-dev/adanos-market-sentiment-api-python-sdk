@@ -4,7 +4,10 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .news_search_summary1 import NewsSearchSummary1, NewsSearchSummary1Dict
+from .news_search_summary_news_search_result_item import (
+    NewsSearchSummaryNewsSearchResultItem,
+    NewsSearchSummaryNewsSearchResultItemDict,
+)
 
 
 class NewsSearchResultItem(SdkBaseModel):
@@ -32,7 +35,7 @@ class NewsSearchResultItem(SdkBaseModel):
     """Configured News graph matching terms, including terms with no mentions in the summary window; article acceptance
     also depends on worker safety and context checks"""
 
-    summary: NewsSearchSummary1
+    summary: NewsSearchSummaryNewsSearchResultItem
     """Last-7-days news summary for this asset"""
 
 
@@ -44,4 +47,4 @@ class NewsSearchResultItemDict(TypedDict):
     sector: NotRequired[str]
     country: NotRequired[str]
     aliases: NotRequired[list[str]]
-    summary: NewsSearchSummary1Dict
+    summary: NewsSearchSummaryNewsSearchResultItemDict

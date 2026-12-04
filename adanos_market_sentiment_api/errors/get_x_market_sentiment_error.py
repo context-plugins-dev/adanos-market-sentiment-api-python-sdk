@@ -7,10 +7,12 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getxmarketsentiment1 import Response422Getxmarketsentiment1
+from ..models.unions.response422_getxmarketsentiment_get_x_market_sentiment import (
+    Response422GetxmarketsentimentGetXMarketSentiment,
+)
 
 GetXMarketSentimentErrorBody: TypeAlias = (
-    ErrorResponse | HistoricalLimitError | Response422Getxmarketsentiment1 | RateLimitError | RawError
+    ErrorResponse | HistoricalLimitError | Response422GetxmarketsentimentGetXMarketSentiment | RateLimitError | RawError
 )
 
 
@@ -23,7 +25,7 @@ class _GetXMarketSentimentError:
             case 403:
                 return decode_json[HistoricalLimitError](content)
             case 422:
-                return decode_json[Response422Getxmarketsentiment1](content)
+                return decode_json[Response422GetxmarketsentimentGetXMarketSentiment](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

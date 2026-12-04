@@ -80,8 +80,8 @@ class RedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
-                list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError | Response422Comparestocks1
-                | RateLimitError | RawError``."""
+                list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
+                Response422ComparestocksCompareStocks | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.compare_stocks(tickers, from_=from_, to=to, request_options=request_options)
         )
@@ -117,8 +117,8 @@ class RedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetredditmarketsentimentGetRedditMarketSentiment |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_reddit_market_sentiment(from_=from_, to=to, request_options=request_options)
         )
@@ -168,7 +168,8 @@ class RedditStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Explanation or database service unavailable Analytics request deadline exceeded Resource not
                 found or no data available for the requested asset/window ``error`` is ``ErrorResponse |
-                HistoricalLimitError | Response422Getstockexplanation1 | RateLimitError | Any | RawError``."""
+                HistoricalLimitError | Response422GetstockexplanationGetStockExplanation | RateLimitError | Any |
+                RawError``."""
         return unwrap(self._with_raw_response.get_stock_explanation(ticker, request_options=request_options))
 
     def get_stock_raw_mentions(
@@ -212,8 +213,8 @@ class RedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getstockrawmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetstockrawmentionsGetStockRawMentions |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_stock_raw_mentions(
                 ticker,
@@ -267,7 +268,7 @@ class RedditStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported ticker
                 ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getstocksentiment1 | RateLimitError | RawError``."""
+                Response422GetstocksentimentGetStockSentiment | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_stock_sentiment(ticker, from_=from_, to=to, request_options=request_options)
         )
@@ -309,8 +310,8 @@ class RedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending countries
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Gettrendingcountries1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GettrendingcountriesGetTrendingCountries | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_trending_countries(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -354,8 +355,8 @@ class RedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending sectors
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Gettrendingsectors1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GettrendingsectorsGetTrendingSectors | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_trending_sectors(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -400,8 +401,8 @@ class RedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending stocks found
-                ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Gettrendingstocks1 |
-                RateLimitError | RawError``."""
+                ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GettrendingstocksGetTrendingStocks | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_trending_stocks(
                 from_=from_, to=to, limit=limit, offset=offset, type_=type_, request_options=request_options
@@ -428,7 +429,7 @@ class RedditStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchstocks1 | RateLimitError | RawError``."""
+                Response422SearchstocksSearchStocks | RateLimitError | RawError``."""
         return unwrap(self._with_raw_response.search_stocks(q, limit=limit, request_options=request_options))
 
     @property
@@ -475,8 +476,8 @@ class AsyncRedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
-                list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError | Response422Comparestocks1
-                | RateLimitError | RawError``."""
+                list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
+                Response422ComparestocksCompareStocks | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.compare_stocks(tickers, from_=from_, to=to, request_options=request_options)
         )
@@ -516,8 +517,8 @@ class AsyncRedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getredditmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetredditmarketsentimentGetRedditMarketSentiment |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_reddit_market_sentiment(
                 from_=from_, to=to, request_options=request_options
@@ -569,7 +570,8 @@ class AsyncRedditStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Explanation or database service unavailable Analytics request deadline exceeded Resource not
                 found or no data available for the requested asset/window ``error`` is ``ErrorResponse |
-                HistoricalLimitError | Response422Getstockexplanation1 | RateLimitError | Any | RawError``."""
+                HistoricalLimitError | Response422GetstockexplanationGetStockExplanation | RateLimitError | Any |
+                RawError``."""
         return unwrap(await self._with_raw_response.get_stock_explanation(ticker, request_options=request_options))
 
     async def get_stock_raw_mentions(
@@ -613,8 +615,8 @@ class AsyncRedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getstockrawmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetstockrawmentionsGetStockRawMentions |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_stock_raw_mentions(
                 ticker,
@@ -668,7 +670,7 @@ class AsyncRedditStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported ticker
                 ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getstocksentiment1 | RateLimitError | RawError``."""
+                Response422GetstocksentimentGetStockSentiment | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_stock_sentiment(
                 ticker, from_=from_, to=to, request_options=request_options
@@ -712,8 +714,8 @@ class AsyncRedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending countries
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Gettrendingcountries1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GettrendingcountriesGetTrendingCountries | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_trending_countries(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -757,8 +759,8 @@ class AsyncRedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending sectors
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Gettrendingsectors1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GettrendingsectorsGetTrendingSectors | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_trending_sectors(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -803,8 +805,8 @@ class AsyncRedditStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending stocks found
-                ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Gettrendingstocks1 |
-                RateLimitError | RawError``."""
+                ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GettrendingstocksGetTrendingStocks | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_trending_stocks(
                 from_=from_, to=to, limit=limit, offset=offset, type_=type_, request_options=request_options
@@ -831,7 +833,7 @@ class AsyncRedditStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchstocks1 | RateLimitError | RawError``."""
+                Response422SearchstocksSearchStocks | RateLimitError | RawError``."""
         return unwrap(await self._with_raw_response.search_stocks(q, limit=limit, request_options=request_options))
 
     @property
@@ -877,7 +879,9 @@ class RedditStocksWithRawResponse(SecuredRawResponse[RawClient, Server, AuthSche
                 "/reddit/stocks/v1/compare"
             ),
             query_params=[
-                param[str]("tickers", tickers), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("tickers", tickers),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=json_decoder[CompareResponse],
@@ -1307,7 +1311,9 @@ class AsyncRedditStocksWithRawResponse(SecuredRawResponse[AsyncRawClient, Server
                 "/reddit/stocks/v1/compare"
             ),
             query_params=[
-                param[str]("tickers", tickers), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("tickers", tickers),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=async_json_decoder[CompareResponse],

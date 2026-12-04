@@ -7,10 +7,16 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getpolymarketmarketsentiment1 import Response422Getpolymarketmarketsentiment1
+from ..models.unions.response422_getpolymarketmarketsentiment_get_polymarket_market_sentiment import (
+    Response422GetpolymarketmarketsentimentGetPolymarketMarketSentiment,
+)
 
 GetPolymarketMarketSentimentErrorBody: TypeAlias = (
-    ErrorResponse | HistoricalLimitError | Response422Getpolymarketmarketsentiment1 | RateLimitError | RawError
+    ErrorResponse
+    | HistoricalLimitError
+    | Response422GetpolymarketmarketsentimentGetPolymarketMarketSentiment
+    | RateLimitError
+    | RawError
 )
 
 
@@ -23,7 +29,7 @@ class _GetPolymarketMarketSentimentError:
             case 403:
                 return decode_json[HistoricalLimitError](content)
             case 422:
-                return decode_json[Response422Getpolymarketmarketsentiment1](content)
+                return decode_json[Response422GetpolymarketmarketsentimentGetPolymarketMarketSentiment](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

@@ -4,7 +4,10 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .stock_search_summary2 import StockSearchSummary2, StockSearchSummary2Dict
+from .stock_search_summary_search_result_item import (
+    StockSearchSummarySearchResultItem,
+    StockSearchSummarySearchResultItemDict,
+)
 
 
 class SearchResultItem(SdkBaseModel):
@@ -31,7 +34,7 @@ class SearchResultItem(SdkBaseModel):
     aliases: Optional[list[str]] = UNSET
     """Alternative names/aliases"""
 
-    summary: StockSearchSummary2
+    summary: StockSearchSummarySearchResultItem
     """Last-7-days Reddit summary for this asset"""
 
 
@@ -43,4 +46,4 @@ class SearchResultItemDict(TypedDict):
     sector: NotRequired[str]
     country: NotRequired[str]
     aliases: NotRequired[list[str]]
-    summary: StockSearchSummary2Dict
+    summary: StockSearchSummarySearchResultItemDict

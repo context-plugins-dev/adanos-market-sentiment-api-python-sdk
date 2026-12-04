@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .enums.trend3 import Trend3OrStr
+from .enums.trend_variant_rntajf import TrendVariantRntajfOrStr
 
 
 class PolymarketTrendingCountry(SdkBaseModel):
@@ -12,7 +12,7 @@ class PolymarketTrendingCountry(SdkBaseModel):
     buzz_score: float
     """Aggregated activity/flow buzz score using trades, volume, breadth, liquidity and participation"""
 
-    trend: Trend3OrStr
+    trend: TrendVariantRntajfOrStr
     """Flow momentum over the current 3 UTC days vs previous 3 UTC days using trades, volume, market breadth and
     liquidity; not price movement. For ``from``/``to``, anchors at ``to`` (or now when ``to`` is today)."""
 
@@ -60,7 +60,7 @@ class PolymarketTrendingCountry(SdkBaseModel):
 
 class PolymarketTrendingCountryDict(TypedDict):
     buzz_score: float
-    trend: Trend3OrStr
+    trend: TrendVariantRntajfOrStr
     trade_count: int
     market_count: int
     current_market_count: int

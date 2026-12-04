@@ -7,10 +7,16 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getpolymarkettrendingcountries1 import Response422Getpolymarkettrendingcountries1
+from ..models.unions.response422_getpolymarkettrendingcountries_get_polymarket_trending_countries import (
+    Response422GetpolymarkettrendingcountriesGetPolymarketTrendingCountries,
+)
 
 GetPolymarketTrendingCountriesErrorBody: TypeAlias = (
-    ErrorResponse | HistoricalLimitError | Response422Getpolymarkettrendingcountries1 | RateLimitError | RawError
+    ErrorResponse
+    | HistoricalLimitError
+    | Response422GetpolymarkettrendingcountriesGetPolymarketTrendingCountries
+    | RateLimitError
+    | RawError
 )
 
 
@@ -23,7 +29,7 @@ class _GetPolymarketTrendingCountriesError:
             case 403:
                 return decode_json[HistoricalLimitError](content)
             case 422:
-                return decode_json[Response422Getpolymarkettrendingcountries1](content)
+                return decode_json[Response422GetpolymarkettrendingcountriesGetPolymarketTrendingCountries](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

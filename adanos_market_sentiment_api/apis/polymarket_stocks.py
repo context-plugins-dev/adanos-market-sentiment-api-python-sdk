@@ -95,8 +95,8 @@ class PolymarketStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Instrument Graph key lookup or database service unavailable; no legacy fallback is used
                 Analytics request deadline exceeded Invalid compare item list ``error`` is ``CompareLimitError |
-                ErrorResponse | HistoricalLimitError | Response422Comparepolymarketstocks1 | RateLimitError |
-                RawError``."""
+                ErrorResponse | HistoricalLimitError | Response422ComparepolymarketstocksComparePolymarketStocks |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.compare_polymarket_stocks(
                 tickers, from_=from_, to=to, request_options=request_options
@@ -131,8 +131,8 @@ class PolymarketStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getpolymarketmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetpolymarketmarketsentimentGetPolymarketMarketSentiment | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_polymarket_market_sentiment(from_=from_, to=to, request_options=request_options)
         )
@@ -227,8 +227,8 @@ class PolymarketStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Instrument Graph key lookup or database service unavailable; no legacy fallback is used
                 Analytics request deadline exceeded Unsupported ticker ``error`` is ``ErrorResponse |
-                HistoricalLimitError | UnsupportedAssetError | Response422Getpolymarketstock1 | RateLimitError |
-                RawError``."""
+                HistoricalLimitError | UnsupportedAssetError | Response422GetpolymarketstockGetPolymarketStock |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_polymarket_stock(ticker, from_=from_, to=to, request_options=request_options)
         )
@@ -283,8 +283,8 @@ class PolymarketStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Instrument Graph key lookup or database service unavailable; no legacy fallback is used
                 Analytics request deadline exceeded Unsupported ticker ``error`` is ``ErrorResponse |
-                HistoricalLimitError | UnsupportedAssetError | Response422Getpolymarketstockrawmentions1 |
-                RateLimitError | RawError``."""
+                HistoricalLimitError | UnsupportedAssetError |
+                Response422GetpolymarketstockrawmentionsGetPolymarketStockRawMentions | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_polymarket_stock_raw_mentions(
                 ticker, from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -327,7 +327,8 @@ class PolymarketStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getpolymarkettrendingcountries1 | RateLimitError |
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetpolymarkettrendingcountriesGetPolymarketTrendingCountries | RateLimitError |
                 RawError``."""
         return unwrap(
             self._with_raw_response.get_polymarket_trending_countries(
@@ -371,8 +372,8 @@ class PolymarketStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getpolymarkettrendingsectors1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetpolymarkettrendingsectorsGetPolymarketTrendingSectors | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_polymarket_trending_sectors(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -420,8 +421,8 @@ class PolymarketStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getpolymarkettrendingstocks1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetpolymarkettrendingstocksGetPolymarketTrendingStocks | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_polymarket_trending_stocks(
                 from_=from_, to=to, limit=limit, offset=offset, type_=type_, request_options=request_options
@@ -450,8 +451,8 @@ class PolymarketStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Instrument Graph key lookup or database service
                 unavailable; no legacy fallback is used Analytics request deadline exceeded Invalid search query
-                parameters ``error`` is ``ErrorResponse | Response422Searchpolymarketstocks1 | RateLimitError |
-                RawError``."""
+                parameters ``error`` is ``ErrorResponse | Response422SearchpolymarketstocksSearchPolymarketStocks |
+                RateLimitError | RawError``."""
         return unwrap(self._with_raw_response.search_polymarket_stocks(q, limit=limit, request_options=request_options))
 
     @property
@@ -497,8 +498,8 @@ class AsyncPolymarketStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Instrument Graph key lookup or database service unavailable; no legacy fallback is used
                 Analytics request deadline exceeded Invalid compare item list ``error`` is ``CompareLimitError |
-                ErrorResponse | HistoricalLimitError | Response422Comparepolymarketstocks1 | RateLimitError |
-                RawError``."""
+                ErrorResponse | HistoricalLimitError | Response422ComparepolymarketstocksComparePolymarketStocks |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.compare_polymarket_stocks(
                 tickers, from_=from_, to=to, request_options=request_options
@@ -537,8 +538,8 @@ class AsyncPolymarketStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getpolymarketmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetpolymarketmarketsentimentGetPolymarketMarketSentiment | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_polymarket_market_sentiment(
                 from_=from_, to=to, request_options=request_options
@@ -637,8 +638,8 @@ class AsyncPolymarketStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Instrument Graph key lookup or database service unavailable; no legacy fallback is used
                 Analytics request deadline exceeded Unsupported ticker ``error`` is ``ErrorResponse |
-                HistoricalLimitError | UnsupportedAssetError | Response422Getpolymarketstock1 | RateLimitError |
-                RawError``."""
+                HistoricalLimitError | UnsupportedAssetError | Response422GetpolymarketstockGetPolymarketStock |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_polymarket_stock(
                 ticker, from_=from_, to=to, request_options=request_options
@@ -695,8 +696,8 @@ class AsyncPolymarketStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Instrument Graph key lookup or database service unavailable; no legacy fallback is used
                 Analytics request deadline exceeded Unsupported ticker ``error`` is ``ErrorResponse |
-                HistoricalLimitError | UnsupportedAssetError | Response422Getpolymarketstockrawmentions1 |
-                RateLimitError | RawError``."""
+                HistoricalLimitError | UnsupportedAssetError |
+                Response422GetpolymarketstockrawmentionsGetPolymarketStockRawMentions | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_polymarket_stock_raw_mentions(
                 ticker, from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -739,7 +740,8 @@ class AsyncPolymarketStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getpolymarkettrendingcountries1 | RateLimitError |
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetpolymarkettrendingcountriesGetPolymarketTrendingCountries | RateLimitError |
                 RawError``."""
         return unwrap(
             await self._with_raw_response.get_polymarket_trending_countries(
@@ -783,8 +785,8 @@ class AsyncPolymarketStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getpolymarkettrendingsectors1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetpolymarkettrendingsectorsGetPolymarketTrendingSectors | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_polymarket_trending_sectors(
                 from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -832,8 +834,8 @@ class AsyncPolymarketStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getpolymarkettrendingstocks1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError |
+                Response422GetpolymarkettrendingstocksGetPolymarketTrendingStocks | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_polymarket_trending_stocks(
                 from_=from_, to=to, limit=limit, offset=offset, type_=type_, request_options=request_options
@@ -862,8 +864,8 @@ class AsyncPolymarketStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Instrument Graph key lookup or database service
                 unavailable; no legacy fallback is used Analytics request deadline exceeded Invalid search query
-                parameters ``error`` is ``ErrorResponse | Response422Searchpolymarketstocks1 | RateLimitError |
-                RawError``."""
+                parameters ``error`` is ``ErrorResponse | Response422SearchpolymarketstocksSearchPolymarketStocks |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.search_polymarket_stocks(q, limit=limit, request_options=request_options)
         )
@@ -909,7 +911,9 @@ class PolymarketStocksWithRawResponse(SecuredRawResponse[RawClient, Server, Auth
                 "/polymarket/stocks/v1/compare"
             ),
             query_params=[
-                param[str]("tickers", tickers), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("tickers", tickers),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=json_decoder[PolymarketCompareResponse],
@@ -1341,7 +1345,9 @@ class AsyncPolymarketStocksWithRawResponse(SecuredRawResponse[AsyncRawClient, Se
                 "/polymarket/stocks/v1/compare"
             ),
             query_params=[
-                param[str]("tickers", tickers), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("tickers", tickers),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=async_json_decoder[PolymarketCompareResponse],

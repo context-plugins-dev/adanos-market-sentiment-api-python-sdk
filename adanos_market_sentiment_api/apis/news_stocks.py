@@ -76,7 +76,7 @@ from ..errors.get_news_trending_stocks_error import (
 from ..errors.search_news_stocks1_error import SearchNewsStocks1ErrorBody, search_news_stocks1_error_mapper
 from ..errors.search_news_stocks_error import SearchNewsStocksErrorBody, search_news_stocks_error_mapper
 from ..models.enums.type import TypeOrStr
-from ..models.enums.type1 import Type1OrStr
+from ..models.enums.type_get_news_trending_stocks import TypeGetNewsTrendingStocksOrStr
 from ..models.news_compare_response import NewsCompareResponse
 from ..models.news_market_sentiment_response import NewsMarketSentimentResponse
 from ..models.news_raw_mentions_response import NewsRawMentionsResponse
@@ -133,7 +133,7 @@ class NewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters News identity lookup or database service unavailable; no Legacy fallback is used Analytics
                 request deadline exceeded Invalid compare item list ``error`` is ``CompareLimitError | ErrorResponse |
-                HistoricalLimitError | Response422Comparenewsstocks1 | RateLimitError | RawError``."""
+                HistoricalLimitError | Response422ComparenewsstocksCompareNewsStocks | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.compare_news_stocks(tickers, from_=from_, to=to, request_options=request_options)
         )
@@ -170,7 +170,7 @@ class NewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
                 list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
-                Response422Comparenewsstocks1 | RateLimitError | RawError``."""
+                Response422ComparenewsstocksCompareNewsStocks | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.compare_news_stocks_adanos_market_sentiment_api_documentation_news_stocks_api(
                 tickers, from_=from_, to=to, days=days, request_options=request_options
@@ -205,8 +205,8 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getnewsmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetnewsmarketsentimentGetNewsMarketSentiment |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_market_sentiment(from_=from_, to=to, request_options=request_options)
         )
@@ -247,8 +247,8 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getnewsmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetnewsmarketsentimentGetNewsMarketSentiment |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_market_sentiment_adanos_market_sentiment_api_documentation_news_stocks_api(
                 from_=from_, to=to, days=days, request_options=request_options
@@ -308,7 +308,8 @@ class NewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Explanation or database service unavailable Analytics request deadline exceeded Resource not
                 found or no data available for the requested asset/window ``error`` is ``ErrorResponse |
-                HistoricalLimitError | Response422Getnewsstockexplanation1 | RateLimitError | Any | RawError``."""
+                HistoricalLimitError | Response422GetnewsstockexplanationGetNewsStockExplanation | RateLimitError | Any
+                | RawError``."""
         return unwrap(self._with_raw_response.get_news_stock_explanation(ticker, request_options=request_options))
 
     def get_news_stock_explanation1(
@@ -335,7 +336,8 @@ class NewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Explanation or database service unavailable Analytics request deadline exceeded Resource not
                 found or no data available for the requested asset/window ``error`` is ``ErrorResponse |
-                HistoricalLimitError | Response422Getnewsstockexplanation1 | RateLimitError | Any | RawError``."""
+                HistoricalLimitError | Response422GetnewsstockexplanationGetNewsStockExplanation | RateLimitError | Any
+                | RawError``."""
         return unwrap(self._with_raw_response.get_news_stock_explanation1(ticker, request_options=request_options))
 
     def get_news_stock_mentions(
@@ -385,7 +387,8 @@ class NewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters News identity lookup or database service unavailable; no Legacy fallback is used Analytics
                 request deadline exceeded Unsupported ticker ``error`` is ``ErrorResponse | HistoricalLimitError |
-                UnsupportedAssetError | Response422Getnewsstockmentions1 | RateLimitError | RawError``."""
+                UnsupportedAssetError | Response422GetnewsstockmentionsGetNewsStockMentions | RateLimitError |
+                RawError``."""
         return unwrap(
             self._with_raw_response.get_news_stock_mentions(
                 ticker, from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -432,8 +435,8 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getnewsstockmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetnewsstockmentionsGetNewsStockMentions |
+                RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_stock_mentions_adanos_market_sentiment_api_documentation_news_stocks_api(
                 ticker, from_=from_, to=to, days=days, limit=limit, offset=offset, request_options=request_options
@@ -484,7 +487,8 @@ class NewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters News identity lookup or database service unavailable; no Legacy fallback is used Analytics
                 request deadline exceeded Unsupported ticker ``error`` is ``ErrorResponse | HistoricalLimitError |
-                UnsupportedAssetError | Response422Getnewsstocksentiment1 | RateLimitError | RawError``."""
+                UnsupportedAssetError | Response422GetnewsstocksentimentGetNewsStockSentiment | RateLimitError |
+                RawError``."""
         return unwrap(
             self._with_raw_response.get_news_stock_sentiment(
                 ticker, from_=from_, to=to, request_options=request_options
@@ -530,7 +534,7 @@ class NewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported ticker
                 ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getnewsstocksentiment1 | RateLimitError | RawError``."""
+                Response422GetnewsstocksentimentGetNewsStockSentiment | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_stock_sentiment_adanos_market_sentiment_api_documentation_news_stocks_api(
                 ticker, from_=from_, to=to, days=days, request_options=request_options
@@ -575,8 +579,8 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending countries
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingcountries1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingcountriesGetNewsTrendingCountries | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_trending_countries(
                 from_=from_, to=to, limit=limit, offset=offset, source=source, request_options=request_options
@@ -623,8 +627,8 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending countries
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingcountries1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingcountriesGetNewsTrendingCountries | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_trending_countries_adanos_market_sentiment_api_documentation_news_stocks_api(
                 from_=from_,
@@ -675,8 +679,8 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending sectors
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingsectors1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingsectorsGetNewsTrendingSectors | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_trending_sectors(
                 from_=from_, to=to, limit=limit, offset=offset, source=source, request_options=request_options
@@ -723,8 +727,8 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending sectors
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingsectors1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingsectorsGetNewsTrendingSectors | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_trending_sectors_adanos_market_sentiment_api_documentation_news_stocks_api(
                 from_=from_,
@@ -778,8 +782,8 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending stocks found
-                ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingstocks1 |
-                RateLimitError | RawError``."""
+                ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingstocksGetNewsTrendingStocks | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_trending_stocks(
                 from_=from_,
@@ -800,7 +804,7 @@ class NewsStocks:
         days: int | None = None,
         limit: int | None = 20,
         offset: int | None = 0,
-        type_: Type1OrStr | None = None,
+        type_: TypeGetNewsTrendingStocksOrStr | None = None,
         source: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> list[NewsTrendingStock]:
@@ -835,8 +839,8 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending stocks found
-                ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingstocks1 |
-                RateLimitError | RawError``."""
+                ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingstocksGetNewsTrendingStocks | RateLimitError | RawError``."""
         return unwrap(
             self._with_raw_response.get_news_trending_stocks_adanos_market_sentiment_api_documentation_news_stocks_api(
                 from_=from_,
@@ -869,7 +873,7 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchnewsstocks1 | RateLimitError | RawError``."""
+                Response422SearchnewsstocksSearchNewsStocks | RateLimitError | RawError``."""
         return unwrap(self._with_raw_response.search_news_stocks(q, limit=limit, request_options=request_options))
 
     def search_news_stocks1(
@@ -891,7 +895,7 @@ class NewsStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchnewsstocks1 | RateLimitError | RawError``."""
+                Response422SearchnewsstocksSearchNewsStocks | RateLimitError | RawError``."""
         return unwrap(self._with_raw_response.search_news_stocks1(q, limit=limit, request_options=request_options))
 
     @property
@@ -942,7 +946,7 @@ class AsyncNewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters News identity lookup or database service unavailable; no Legacy fallback is used Analytics
                 request deadline exceeded Invalid compare item list ``error`` is ``CompareLimitError | ErrorResponse |
-                HistoricalLimitError | Response422Comparenewsstocks1 | RateLimitError | RawError``."""
+                HistoricalLimitError | Response422ComparenewsstocksCompareNewsStocks | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.compare_news_stocks(
                 tickers, from_=from_, to=to, request_options=request_options
@@ -981,7 +985,7 @@ class AsyncNewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Invalid compare item
                 list ``error`` is ``CompareLimitError | ErrorResponse | HistoricalLimitError |
-                Response422Comparenewsstocks1 | RateLimitError | RawError``."""
+                Response422ComparenewsstocksCompareNewsStocks | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.compare_news_stocks_adanos_market_sentiment_api_documentation_news_stocks_api(
                 tickers, from_=from_, to=to, days=days, request_options=request_options
@@ -1020,8 +1024,8 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getnewsmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetnewsmarketsentimentGetNewsMarketSentiment |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_market_sentiment(from_=from_, to=to, request_options=request_options)
         )
@@ -1062,8 +1066,8 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getnewsmarketsentiment1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetnewsmarketsentimentGetNewsMarketSentiment |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_market_sentiment_adanos_market_sentiment_api_documentation_news_stocks_api(
                 from_=from_, to=to, days=days, request_options=request_options
@@ -1123,7 +1127,8 @@ class AsyncNewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Explanation or database service unavailable Analytics request deadline exceeded Resource not
                 found or no data available for the requested asset/window ``error`` is ``ErrorResponse |
-                HistoricalLimitError | Response422Getnewsstockexplanation1 | RateLimitError | Any | RawError``."""
+                HistoricalLimitError | Response422GetnewsstockexplanationGetNewsStockExplanation | RateLimitError | Any
+                | RawError``."""
         return unwrap(await self._with_raw_response.get_news_stock_explanation(ticker, request_options=request_options))
 
     async def get_news_stock_explanation1(
@@ -1150,7 +1155,8 @@ class AsyncNewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Explanation or database service unavailable Analytics request deadline exceeded Resource not
                 found or no data available for the requested asset/window ``error`` is ``ErrorResponse |
-                HistoricalLimitError | Response422Getnewsstockexplanation1 | RateLimitError | Any | RawError``."""
+                HistoricalLimitError | Response422GetnewsstockexplanationGetNewsStockExplanation | RateLimitError | Any
+                | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_stock_explanation1(ticker, request_options=request_options)
         )
@@ -1202,7 +1208,8 @@ class AsyncNewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters News identity lookup or database service unavailable; no Legacy fallback is used Analytics
                 request deadline exceeded Unsupported ticker ``error`` is ``ErrorResponse | HistoricalLimitError |
-                UnsupportedAssetError | Response422Getnewsstockmentions1 | RateLimitError | RawError``."""
+                UnsupportedAssetError | Response422GetnewsstockmentionsGetNewsStockMentions | RateLimitError |
+                RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_stock_mentions(
                 ticker, from_=from_, to=to, limit=limit, offset=offset, request_options=request_options
@@ -1249,8 +1256,8 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded ``error`` is
-                ``ErrorResponse | HistoricalLimitError | Response422Getnewsstockmentions1 | RateLimitError |
-                RawError``."""
+                ``ErrorResponse | HistoricalLimitError | Response422GetnewsstockmentionsGetNewsStockMentions |
+                RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_stock_mentions_adanos_market_sentiment_api_documentation_news_stocks_api(
                 ticker, from_=from_, to=to, days=days, limit=limit, offset=offset, request_options=request_options
@@ -1301,7 +1308,8 @@ class AsyncNewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters News identity lookup or database service unavailable; no Legacy fallback is used Analytics
                 request deadline exceeded Unsupported ticker ``error`` is ``ErrorResponse | HistoricalLimitError |
-                UnsupportedAssetError | Response422Getnewsstocksentiment1 | RateLimitError | RawError``."""
+                UnsupportedAssetError | Response422GetnewsstocksentimentGetNewsStockSentiment | RateLimitError |
+                RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_stock_sentiment(
                 ticker, from_=from_, to=to, request_options=request_options
@@ -1347,7 +1355,7 @@ class AsyncNewsStocks:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded Unsupported ticker
                 ``error`` is ``ErrorResponse | HistoricalLimitError | UnsupportedAssetError |
-                Response422Getnewsstocksentiment1 | RateLimitError | RawError``."""
+                Response422GetnewsstocksentimentGetNewsStockSentiment | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_stock_sentiment_adanos_market_sentiment_api_documentation_news_stocks_api(
                 ticker, from_=from_, to=to, days=days, request_options=request_options
@@ -1392,8 +1400,8 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending countries
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingcountries1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingcountriesGetNewsTrendingCountries | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_trending_countries(
                 from_=from_, to=to, limit=limit, offset=offset, source=source, request_options=request_options
@@ -1440,8 +1448,8 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending countries
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingcountries1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingcountriesGetNewsTrendingCountries | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_trending_countries_adanos_market_sentiment_api_documentation_news_stocks_api(
                 from_=from_,
@@ -1492,8 +1500,8 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending sectors
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingsectors1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingsectorsGetNewsTrendingSectors | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_trending_sectors(
                 from_=from_, to=to, limit=limit, offset=offset, source=source, request_options=request_options
@@ -1540,8 +1548,8 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending sectors
-                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingsectors1 |
-                RateLimitError | RawError``."""
+                found ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingsectorsGetNewsTrendingSectors | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_trending_sectors_adanos_market_sentiment_api_documentation_news_stocks_api(
                 from_=from_,
@@ -1595,8 +1603,8 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending stocks found
-                ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingstocks1 |
-                RateLimitError | RawError``."""
+                ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingstocksGetNewsTrendingStocks | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_trending_stocks(
                 from_=from_,
@@ -1617,7 +1625,7 @@ class AsyncNewsStocks:
         days: int | None = None,
         limit: int | None = 20,
         offset: int | None = 0,
-        type_: Type1OrStr | None = None,
+        type_: TypeGetNewsTrendingStocksOrStr | None = None,
         source: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> list[NewsTrendingStock]:
@@ -1652,8 +1660,8 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Historical data limit exceeded Rate limit exceeded Invalid period or query
                 parameters Database temporarily unavailable Analytics request deadline exceeded No trending stocks found
-                ``error`` is ``ErrorResponse | HistoricalLimitError | Any | Response422Getnewstrendingstocks1 |
-                RateLimitError | RawError``."""
+                ``error`` is ``ErrorResponse | HistoricalLimitError | Any |
+                Response422GetnewstrendingstocksGetNewsTrendingStocks | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.get_news_trending_stocks_adanos_market_sentiment_api_documentation_news_stocks_api(
                 from_=from_,
@@ -1686,7 +1694,7 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchnewsstocks1 | RateLimitError | RawError``."""
+                Response422SearchnewsstocksSearchNewsStocks | RateLimitError | RawError``."""
         return unwrap(await self._with_raw_response.search_news_stocks(q, limit=limit, request_options=request_options))
 
     async def search_news_stocks1(
@@ -1708,7 +1716,7 @@ class AsyncNewsStocks:
         Raises:
             ApiError: Authentication failed Rate limit exceeded Database temporarily unavailable Analytics request
                 deadline exceeded Invalid search query parameters ``error`` is ``ErrorResponse |
-                Response422Searchnewsstocks1 | RateLimitError | RawError``."""
+                Response422SearchnewsstocksSearchNewsStocks | RateLimitError | RawError``."""
         return unwrap(
             await self._with_raw_response.search_news_stocks1(q, limit=limit, request_options=request_options)
         )
@@ -1759,7 +1767,9 @@ class NewsStocksWithRawResponse(SecuredRawResponse[RawClient, Server, AuthScheme
                 "/news/stocks/v1/compare"
             ),
             query_params=[
-                param[str]("tickers", tickers), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("tickers", tickers),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=json_decoder[NewsCompareResponse],
@@ -1885,7 +1895,9 @@ class NewsStocksWithRawResponse(SecuredRawResponse[RawClient, Server, AuthScheme
                 "/market-sentiment"
             ),
             query_params=[
-                param[Date | None]("from", from_), param[Date | None]("to", to), param[int | None]("days", days)
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
+                param[int | None]("days", days),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=json_decoder[NewsMarketSentimentResponse],
@@ -2202,7 +2214,9 @@ class NewsStocksWithRawResponse(SecuredRawResponse[RawClient, Server, AuthScheme
             ),
             path_params=[param[str]("ticker", ticker)],
             query_params=[
-                param[Date | None]("from", from_), param[Date | None]("to", to), param[int | None]("days", days)
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
+                param[int | None]("days", days),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=json_decoder[NewsStockSentiment],
@@ -2492,7 +2506,7 @@ class NewsStocksWithRawResponse(SecuredRawResponse[RawClient, Server, AuthScheme
         days: int | None = None,
         limit: int | None = 20,
         offset: int | None = 0,
-        type_: Type1OrStr | None = None,
+        type_: TypeGetNewsTrendingStocksOrStr | None = None,
         source: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[
@@ -2534,7 +2548,7 @@ class NewsStocksWithRawResponse(SecuredRawResponse[RawClient, Server, AuthScheme
                 param[int | None]("days", days),
                 param[int | None]("limit", limit),
                 param[int | None]("offset", offset),
-                param[Type1OrStr | None]("type", type_),
+                param[TypeGetNewsTrendingStocksOrStr | None]("type", type_),
                 param[str | None]("source", source),
             ],
             auth_scheme=self._auth.api_key_auth,
@@ -2637,7 +2651,9 @@ class AsyncNewsStocksWithRawResponse(SecuredRawResponse[AsyncRawClient, Server, 
                 "/news/stocks/v1/compare"
             ),
             query_params=[
-                param[str]("tickers", tickers), param[Date | None]("from", from_), param[Date | None]("to", to)
+                param[str]("tickers", tickers),
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=async_json_decoder[NewsCompareResponse],
@@ -2767,7 +2783,9 @@ class AsyncNewsStocksWithRawResponse(SecuredRawResponse[AsyncRawClient, Server, 
                 "/market-sentiment"
             ),
             query_params=[
-                param[Date | None]("from", from_), param[Date | None]("to", to), param[int | None]("days", days)
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
+                param[int | None]("days", days),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=async_json_decoder[NewsMarketSentimentResponse],
@@ -3084,7 +3102,9 @@ class AsyncNewsStocksWithRawResponse(SecuredRawResponse[AsyncRawClient, Server, 
             ),
             path_params=[param[str]("ticker", ticker)],
             query_params=[
-                param[Date | None]("from", from_), param[Date | None]("to", to), param[int | None]("days", days)
+                param[Date | None]("from", from_),
+                param[Date | None]("to", to),
+                param[int | None]("days", days),
             ],
             auth_scheme=self._auth.api_key_auth,
             decoder=async_json_decoder[NewsStockSentiment],
@@ -3374,7 +3394,7 @@ class AsyncNewsStocksWithRawResponse(SecuredRawResponse[AsyncRawClient, Server, 
         days: int | None = None,
         limit: int | None = 20,
         offset: int | None = 0,
-        type_: Type1OrStr | None = None,
+        type_: TypeGetNewsTrendingStocksOrStr | None = None,
         source: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[
@@ -3416,7 +3436,7 @@ class AsyncNewsStocksWithRawResponse(SecuredRawResponse[AsyncRawClient, Server, 
                 param[int | None]("days", days),
                 param[int | None]("limit", limit),
                 param[int | None]("offset", offset),
-                param[Type1OrStr | None]("type", type_),
+                param[TypeGetNewsTrendingStocksOrStr | None]("type", type_),
                 param[str | None]("source", source),
             ],
             auth_scheme=self._auth.api_key_auth,

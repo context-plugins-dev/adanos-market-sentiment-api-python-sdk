@@ -7,10 +7,16 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getxstockrawmentions1 import Response422Getxstockrawmentions1
+from ..models.unions.response422_getxstockrawmentions_get_x_stock_raw_mentions import (
+    Response422GetxstockrawmentionsGetXStockRawMentions,
+)
 
 GetXStockRawMentionsErrorBody: TypeAlias = (
-    ErrorResponse | HistoricalLimitError | Response422Getxstockrawmentions1 | RateLimitError | RawError
+    ErrorResponse
+    | HistoricalLimitError
+    | Response422GetxstockrawmentionsGetXStockRawMentions
+    | RateLimitError
+    | RawError
 )
 
 
@@ -23,7 +29,7 @@ class _GetXStockRawMentionsError:
             case 403:
                 return decode_json[HistoricalLimitError](content)
             case 422:
-                return decode_json[Response422Getxstockrawmentions1](content)
+                return decode_json[Response422GetxstockrawmentionsGetXStockRawMentions](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

@@ -8,10 +8,15 @@ from ..models.compare_limit_error import CompareLimitError
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_comparexstocks1 import Response422Comparexstocks1
+from ..models.unions.response422_comparexstocks_compare_x_stocks import Response422ComparexstocksCompareXStocks
 
 CompareXStocksErrorBody: TypeAlias = (
-    CompareLimitError | ErrorResponse | HistoricalLimitError | Response422Comparexstocks1 | RateLimitError | RawError
+    CompareLimitError
+    | ErrorResponse
+    | HistoricalLimitError
+    | Response422ComparexstocksCompareXStocks
+    | RateLimitError
+    | RawError
 )
 
 
@@ -26,7 +31,7 @@ class _CompareXStocksError:
             case 403:
                 return decode_json[HistoricalLimitError](content)
             case 422:
-                return decode_json[Response422Comparexstocks1](content)
+                return decode_json[Response422ComparexstocksCompareXStocks](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:

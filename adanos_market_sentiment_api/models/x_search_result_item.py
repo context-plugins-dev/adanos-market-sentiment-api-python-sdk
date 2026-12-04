@@ -4,7 +4,7 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .x_search_summary2 import XSearchSummary2, XSearchSummary2Dict
+from .x_search_summary_x_search_result_item import XSearchSummaryXSearchResultItem, XSearchSummaryXSearchResultItemDict
 
 
 class XSearchResultItem(SdkBaseModel):
@@ -31,7 +31,7 @@ class XSearchResultItem(SdkBaseModel):
     aliases: Optional[list[str]] = UNSET
     """Alternative names/aliases"""
 
-    summary: XSearchSummary2
+    summary: XSearchSummaryXSearchResultItem
     """Last-7-days X summary for this asset"""
 
 
@@ -43,4 +43,4 @@ class XSearchResultItemDict(TypedDict):
     sector: NotRequired[str]
     country: NotRequired[str]
     aliases: NotRequired[list[str]]
-    summary: XSearchSummary2Dict
+    summary: XSearchSummaryXSearchResultItemDict

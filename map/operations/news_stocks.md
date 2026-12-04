@@ -17,7 +17,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsCompareResponse`
 - **Returns (raw)**: `ApiResult[NewsCompareResponse, CompareNewsStocksErrorBody]`
 - **Error**: `CompareNewsStocksErrorBody` — **Case A (typed)**
-- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Comparenewsstocks1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422ComparenewsstocksCompareNewsStocks` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -26,7 +26,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `CompareLimitError` | `adanos_market_sentiment_api/models/compare_limit_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Comparenewsstocks1` | `adanos_market_sentiment_api/models/unions/response422_comparenewsstocks1.py` |
+| `Response422ComparenewsstocksCompareNewsStocks` | `adanos_market_sentiment_api/models/unions/response422_comparenewsstocks_compare_news_stocks.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.compare_news_stocks_adanos_market_sentiment_api_documentation_news_stocks_api
@@ -40,7 +40,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsCompareResponse`
 - **Returns (raw)**: `ApiResult[NewsCompareResponse, CompareNewsStocksAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody]`
 - **Error**: `CompareNewsStocksAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` — **Case A (typed)**
-- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Comparenewsstocks1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `CompareLimitError` [400] · `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422ComparenewsstocksCompareNewsStocks` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -49,7 +49,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `CompareLimitError` | `adanos_market_sentiment_api/models/compare_limit_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Comparenewsstocks1` | `adanos_market_sentiment_api/models/unions/response422_comparenewsstocks1.py` |
+| `Response422ComparenewsstocksCompareNewsStocks` | `adanos_market_sentiment_api/models/unions/response422_comparenewsstocks_compare_news_stocks.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_market_sentiment
@@ -62,7 +62,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsMarketSentimentResponse`
 - **Returns (raw)**: `ApiResult[NewsMarketSentimentResponse, GetNewsMarketSentimentErrorBody]`
 - **Error**: `GetNewsMarketSentimentErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getnewsmarketsentiment1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetnewsmarketsentimentGetNewsMarketSentiment` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -70,7 +70,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsMarketSentimentErrorBody` | `adanos_market_sentiment_api/errors/get_news_market_sentiment_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewsmarketsentiment1` | `adanos_market_sentiment_api/models/unions/response422_getnewsmarketsentiment1.py` |
+| `Response422GetnewsmarketsentimentGetNewsMarketSentiment` | `adanos_market_sentiment_api/models/unions/response422_getnewsmarketsentiment_get_news_market_sentiment.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_market_sentiment_adanos_market_sentiment_api_documentation_news_stocks_api
@@ -83,7 +83,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsMarketSentimentResponse`
 - **Returns (raw)**: `ApiResult[NewsMarketSentimentResponse, GetNewsMarketSentimentAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody]`
 - **Error**: `GetNewsMarketSentimentAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getnewsmarketsentiment1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetnewsmarketsentimentGetNewsMarketSentiment` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -91,7 +91,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsMarketSentimentAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` | `adanos_market_sentiment_api/errors/get_news_market_sentiment_adanos_market_sentiment_api_documentation_news_stocks_api_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewsmarketsentiment1` | `adanos_market_sentiment_api/models/unions/response422_getnewsmarketsentiment1.py` |
+| `Response422GetnewsmarketsentimentGetNewsMarketSentiment` | `adanos_market_sentiment_api/models/unions/response422_getnewsmarketsentiment_get_news_market_sentiment.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_stats
@@ -124,7 +124,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `StockExplanationResponse`
 - **Returns (raw)**: `ApiResult[StockExplanationResponse, GetNewsStockExplanationErrorBody]`
 - **Error**: `GetNewsStockExplanationErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 404, 504] · `HistoricalLimitError` [403] · `Response422Getnewsstockexplanation1` [422] · `RateLimitError` [429] · `Any` [503] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 404, 504] · `HistoricalLimitError` [403] · `Response422GetnewsstockexplanationGetNewsStockExplanation` [422] · `RateLimitError` [429] · `Any` [503] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -132,7 +132,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsStockExplanationErrorBody` | `adanos_market_sentiment_api/errors/get_news_stock_explanation_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewsstockexplanation1` | `adanos_market_sentiment_api/models/unions/response422_getnewsstockexplanation1.py` |
+| `Response422GetnewsstockexplanationGetNewsStockExplanation` | `adanos_market_sentiment_api/models/unions/response422_getnewsstockexplanation_get_news_stock_explanation.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_stock_explanation1
@@ -146,7 +146,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `StockExplanationResponse`
 - **Returns (raw)**: `ApiResult[StockExplanationResponse, GetNewsStockExplanation1ErrorBody]`
 - **Error**: `GetNewsStockExplanation1ErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 404, 504] · `HistoricalLimitError` [403] · `Response422Getnewsstockexplanation1` [422] · `RateLimitError` [429] · `Any` [503] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 404, 504] · `HistoricalLimitError` [403] · `Response422GetnewsstockexplanationGetNewsStockExplanation` [422] · `RateLimitError` [429] · `Any` [503] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -154,7 +154,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsStockExplanation1ErrorBody` | `adanos_market_sentiment_api/errors/get_news_stock_explanation1_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewsstockexplanation1` | `adanos_market_sentiment_api/models/unions/response422_getnewsstockexplanation1.py` |
+| `Response422GetnewsstockexplanationGetNewsStockExplanation` | `adanos_market_sentiment_api/models/unions/response422_getnewsstockexplanation_get_news_stock_explanation.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_stock_mentions
@@ -168,7 +168,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsRawMentionsResponse`
 - **Returns (raw)**: `ApiResult[NewsRawMentionsResponse, GetNewsStockMentionsErrorBody]`
 - **Error**: `GetNewsStockMentionsErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422Getnewsstockmentions1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422GetnewsstockmentionsGetNewsStockMentions` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -177,7 +177,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
 | `UnsupportedAssetError` | `adanos_market_sentiment_api/models/unsupported_asset_error.py` |
-| `Response422Getnewsstockmentions1` | `adanos_market_sentiment_api/models/unions/response422_getnewsstockmentions1.py` |
+| `Response422GetnewsstockmentionsGetNewsStockMentions` | `adanos_market_sentiment_api/models/unions/response422_getnewsstockmentions_get_news_stock_mentions.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_stock_mentions_adanos_market_sentiment_api_documentation_news_stocks_api
@@ -191,7 +191,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsRawMentionsResponse`
 - **Returns (raw)**: `ApiResult[NewsRawMentionsResponse, GetNewsStockMentionsAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody]`
 - **Error**: `GetNewsStockMentionsAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422Getnewsstockmentions1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Response422GetnewsstockmentionsGetNewsStockMentions` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -199,7 +199,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsStockMentionsAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` | `adanos_market_sentiment_api/errors/get_news_stock_mentions_adanos_market_sentiment_api_documentation_news_stocks_api_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewsstockmentions1` | `adanos_market_sentiment_api/models/unions/response422_getnewsstockmentions1.py` |
+| `Response422GetnewsstockmentionsGetNewsStockMentions` | `adanos_market_sentiment_api/models/unions/response422_getnewsstockmentions_get_news_stock_mentions.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_stock_sentiment
@@ -213,7 +213,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsStockSentiment`
 - **Returns (raw)**: `ApiResult[NewsStockSentiment, GetNewsStockSentimentErrorBody]`
 - **Error**: `GetNewsStockSentimentErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422Getnewsstocksentiment1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422GetnewsstocksentimentGetNewsStockSentiment` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -222,7 +222,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
 | `UnsupportedAssetError` | `adanos_market_sentiment_api/models/unsupported_asset_error.py` |
-| `Response422Getnewsstocksentiment1` | `adanos_market_sentiment_api/models/unions/response422_getnewsstocksentiment1.py` |
+| `Response422GetnewsstocksentimentGetNewsStockSentiment` | `adanos_market_sentiment_api/models/unions/response422_getnewsstocksentiment_get_news_stock_sentiment.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_stock_sentiment_adanos_market_sentiment_api_documentation_news_stocks_api
@@ -236,7 +236,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsStockSentiment`
 - **Returns (raw)**: `ApiResult[NewsStockSentiment, GetNewsStockSentimentAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody]`
 - **Error**: `GetNewsStockSentimentAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422Getnewsstocksentiment1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `UnsupportedAssetError` [404] · `Response422GetnewsstocksentimentGetNewsStockSentiment` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -245,7 +245,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
 | `UnsupportedAssetError` | `adanos_market_sentiment_api/models/unsupported_asset_error.py` |
-| `Response422Getnewsstocksentiment1` | `adanos_market_sentiment_api/models/unions/response422_getnewsstocksentiment1.py` |
+| `Response422GetnewsstocksentimentGetNewsStockSentiment` | `adanos_market_sentiment_api/models/unions/response422_getnewsstocksentiment_get_news_stock_sentiment.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_trending_countries
@@ -258,7 +258,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[NewsTrendingCountry]`
 - **Returns (raw)**: `ApiResult[list[NewsTrendingCountry], GetNewsTrendingCountriesErrorBody]`
 - **Error**: `GetNewsTrendingCountriesErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422Getnewstrendingcountries1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422GetnewstrendingcountriesGetNewsTrendingCountries` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -266,7 +266,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsTrendingCountriesErrorBody` | `adanos_market_sentiment_api/errors/get_news_trending_countries_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewstrendingcountries1` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingcountries1.py` |
+| `Response422GetnewstrendingcountriesGetNewsTrendingCountries` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingcountries_get_news_trending_countries.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_trending_countries_adanos_market_sentiment_api_documentation_news_stocks_api
@@ -279,7 +279,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[NewsTrendingCountry]`
 - **Returns (raw)**: `ApiResult[list[NewsTrendingCountry], GetNewsTrendingCountriesAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody]`
 - **Error**: `GetNewsTrendingCountriesAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422Getnewstrendingcountries1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422GetnewstrendingcountriesGetNewsTrendingCountries` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -287,7 +287,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsTrendingCountriesAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` | `adanos_market_sentiment_api/errors/get_news_trending_countries_adanos_market_sentiment_api_documentation_news_stocks_api_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewstrendingcountries1` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingcountries1.py` |
+| `Response422GetnewstrendingcountriesGetNewsTrendingCountries` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingcountries_get_news_trending_countries.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_trending_sectors
@@ -300,7 +300,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[NewsTrendingSector]`
 - **Returns (raw)**: `ApiResult[list[NewsTrendingSector], GetNewsTrendingSectorsErrorBody]`
 - **Error**: `GetNewsTrendingSectorsErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422Getnewstrendingsectors1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422GetnewstrendingsectorsGetNewsTrendingSectors` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -308,7 +308,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsTrendingSectorsErrorBody` | `adanos_market_sentiment_api/errors/get_news_trending_sectors_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewstrendingsectors1` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingsectors1.py` |
+| `Response422GetnewstrendingsectorsGetNewsTrendingSectors` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingsectors_get_news_trending_sectors.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_trending_sectors_adanos_market_sentiment_api_documentation_news_stocks_api
@@ -321,7 +321,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[NewsTrendingSector]`
 - **Returns (raw)**: `ApiResult[list[NewsTrendingSector], GetNewsTrendingSectorsAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody]`
 - **Error**: `GetNewsTrendingSectorsAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422Getnewstrendingsectors1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422GetnewstrendingsectorsGetNewsTrendingSectors` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -329,7 +329,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsTrendingSectorsAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` | `adanos_market_sentiment_api/errors/get_news_trending_sectors_adanos_market_sentiment_api_documentation_news_stocks_api_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewstrendingsectors1` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingsectors1.py` |
+| `Response422GetnewstrendingsectorsGetNewsTrendingSectors` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingsectors_get_news_trending_sectors.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_trending_stocks
@@ -342,7 +342,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `list[NewsTrendingStock]`
 - **Returns (raw)**: `ApiResult[list[NewsTrendingStock], GetNewsTrendingStocksErrorBody]`
 - **Error**: `GetNewsTrendingStocksErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422Getnewstrendingstocks1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422GetnewstrendingstocksGetNewsTrendingStocks` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
@@ -351,7 +351,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `GetNewsTrendingStocksErrorBody` | `adanos_market_sentiment_api/errors/get_news_trending_stocks_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewstrendingstocks1` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingstocks1.py` |
+| `Response422GetnewstrendingstocksGetNewsTrendingStocks` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingstocks_get_news_trending_stocks.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.get_news_trending_stocks_adanos_market_sentiment_api_documentation_news_stocks_api
@@ -359,21 +359,21 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `GET /trending`
 - **Auth**: `api_key_auth`
 - **Server**: `default_adanos_market_sentiment_api_documentation_health_check_api`
-- **Signature**: `def get_news_trending_stocks_adanos_market_sentiment_api_documentation_news_stocks_api(*, from_: Date | None = None, to: Date | None = None, days: int | None = None, limit: int | None = 20, offset: int | None = 0, type_: Type1OrStr | None = None, source: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def get_news_trending_stocks_adanos_market_sentiment_api_documentation_news_stocks_api(*, from_: Date | None = None, to: Date | None = None, days: int | None = None, limit: int | None = 20, offset: int | None = 0, type_: TypeGetNewsTrendingStocksOrStr | None = None, source: str | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `from_` — query `from` · `to` — query · `days` — query · `limit` — query · `offset` — query · `type_` — query `type` · `source` — query
 - **Returns (parsed)**: `list[NewsTrendingStock]`
 - **Returns (raw)**: `ApiResult[list[NewsTrendingStock], GetNewsTrendingStocksAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody]`
 - **Error**: `GetNewsTrendingStocksAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422Getnewstrendingstocks1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `HistoricalLimitError` [403] · `Any` [404] · `Response422GetnewstrendingstocksGetNewsTrendingStocks` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
-| `Type1OrStr` | `adanos_market_sentiment_api/models/enums/type1.py` |
+| `TypeGetNewsTrendingStocksOrStr` | `adanos_market_sentiment_api/models/enums/type_get_news_trending_stocks.py` |
 | `NewsTrendingStock` | `adanos_market_sentiment_api/models/news_trending_stock.py` |
 | `GetNewsTrendingStocksAdanosMarketSentimentApiDocumentationNewsStocksApiErrorBody` | `adanos_market_sentiment_api/errors/get_news_trending_stocks_adanos_market_sentiment_api_documentation_news_stocks_api_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
 | `HistoricalLimitError` | `adanos_market_sentiment_api/models/historical_limit_error.py` |
-| `Response422Getnewstrendingstocks1` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingstocks1.py` |
+| `Response422GetnewstrendingstocksGetNewsTrendingStocks` | `adanos_market_sentiment_api/models/unions/response422_getnewstrendingstocks_get_news_trending_stocks.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.search_news_stocks
@@ -387,14 +387,14 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsSearchResponse`
 - **Returns (raw)**: `ApiResult[NewsSearchResponse, SearchNewsStocksErrorBody]`
 - **Error**: `SearchNewsStocksErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422Searchnewsstocks1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422SearchnewsstocksSearchNewsStocks` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
 | `NewsSearchResponse` | `adanos_market_sentiment_api/models/news_search_response.py` |
 | `SearchNewsStocksErrorBody` | `adanos_market_sentiment_api/errors/search_news_stocks_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
-| `Response422Searchnewsstocks1` | `adanos_market_sentiment_api/models/unions/response422_searchnewsstocks1.py` |
+| `Response422SearchnewsstocksSearchNewsStocks` | `adanos_market_sentiment_api/models/unions/response422_searchnewsstocks_search_news_stocks.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 
 ### client.news_stocks.search_news_stocks1
@@ -408,13 +408,13 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Returns (parsed)**: `NewsSearchResponse`
 - **Returns (raw)**: `ApiResult[NewsSearchResponse, SearchNewsStocks1ErrorBody]`
 - **Error**: `SearchNewsStocks1ErrorBody` — **Case A (typed)**
-- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422Searchnewsstocks1` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
+- **Error arms**: `ErrorResponse` [401, 503, 504] · `Response422SearchnewsstocksSearchNewsStocks` [422] · `RateLimitError` [429] · `RawError` [anything unmapped]
 
 | Type | Source |
 | --- | --- |
 | `NewsSearchResponse` | `adanos_market_sentiment_api/models/news_search_response.py` |
 | `SearchNewsStocks1ErrorBody` | `adanos_market_sentiment_api/errors/search_news_stocks1_error.py` |
 | `ErrorResponse` | `adanos_market_sentiment_api/models/error_response.py` |
-| `Response422Searchnewsstocks1` | `adanos_market_sentiment_api/models/unions/response422_searchnewsstocks1.py` |
+| `Response422SearchnewsstocksSearchNewsStocks` | `adanos_market_sentiment_api/models/unions/response422_searchnewsstocks_search_news_stocks.py` |
 | `RateLimitError` | `adanos_market_sentiment_api/models/rate_limit_error.py` |
 

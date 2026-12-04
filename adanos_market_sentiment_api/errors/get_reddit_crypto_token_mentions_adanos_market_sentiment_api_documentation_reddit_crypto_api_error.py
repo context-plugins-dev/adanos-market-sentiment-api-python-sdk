@@ -7,10 +7,16 @@ from ..core import ErrorMapper, RawError, decode_json
 from ..models.error_response import ErrorResponse
 from ..models.historical_limit_error import HistoricalLimitError
 from ..models.rate_limit_error import RateLimitError
-from ..models.unions.response422_getredditcryptotokenmentions1 import Response422Getredditcryptotokenmentions1
+from ..models.unions.response422_getredditcryptotokenmentions_get_reddit_crypto_token_mentions import (
+    Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions,
+)
 
 GetRedditCryptoTokenMentionsAdanosMarketSentimentApiDocumentationRedditCryptoApiErrorBody: TypeAlias = (
-    ErrorResponse | HistoricalLimitError | Response422Getredditcryptotokenmentions1 | RateLimitError | RawError
+    ErrorResponse
+    | HistoricalLimitError
+    | Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions
+    | RateLimitError
+    | RawError
 )
 
 
@@ -25,7 +31,7 @@ class _GetRedditCryptoTokenMentionsAdanosMarketSentimentApiDocumentationRedditCr
             case 403:
                 return decode_json[HistoricalLimitError](content)
             case 422:
-                return decode_json[Response422Getredditcryptotokenmentions1](content)
+                return decode_json[Response422GetredditcryptotokenmentionsGetRedditCryptoTokenMentions](content)
             case 429:
                 return decode_json[RateLimitError](content)
             case _:
